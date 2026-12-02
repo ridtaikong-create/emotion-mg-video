@@ -1,0 +1,69 @@
+{
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "duration": 270.863673,
+  "shots": 27,
+  "sceneSeconds": {
+    "argument": 8.1,
+    "bedroom": 9.02,
+    "chat": 41.06,
+    "comparison": 13.62,
+    "flow": 37.474,
+    "heart": 9.04,
+    "phonefeed": 9.28,
+    "repair": 11.54,
+    "rest": 10.58,
+    "shield": 28.34,
+    "split": 63.47,
+    "street": 10.24,
+    "unreplied": 8.62,
+    "work": 10.48
+  },
+  "sourceScenesReusedFromV4": true,
+  "staleInputRejected": true,
+  "assetStrategy": "Official Open Peeps prebuilt CC0 SVG bust assets; two consistent warm-recolored profiles used as message participants in semantically matched phone conversations.",
+  "externalAssets": [
+    {
+      "id": "openpeeps-woman-11",
+      "source": "Flat Assets/Templates/Bust/peep-11.svg",
+      "path": "woman-11.svg",
+      "tags": [
+        "woman",
+        "chat",
+        "listen",
+        "relationship",
+        "portrait"
+      ],
+      "role": "woman",
+      "palette": {
+        "#000000": "#614638",
+        "#FFFFFF": "#f4ebdd"
+      },
+      "sha256": "1af3aae9332e475afe5cb766cb203bb3cbac23a8f797e385cd42166253f32987"
+    },
+    {
+      "id": "openpeeps-man-4",
+      "source": "Flat Assets/Templates/Bust/peep-4.svg",
+      "path": "man-4.svg",
+      "tags": [
+        "man",
+        "chat",
+        "listen",
+        "relationship",
+        "portrait"
+      ],
+      "role": "man",
+      "palette": {
+        "#000000": "#614638",
+        "#FFFFFF": "#f4ebdd"
+      },
+      "sha256": "9e353d153370fdad35ee0dcc357c53ed4976e1a0e869be49274be84c947e293c"
+    }
+  ],
+  "notes": [
+    "V3/V4 scene and subtitle alignment reused only after exact current audio and script SHA-256 equality checks.",
+    "New asset overlays are limited to phone/chat scenes; unchanged scenes reuse verified V4 animation renders."
+  ]
+}

@@ -74,3 +74,14 @@ npm run render
 见 `docs/REFERENCE_ANALYSIS.md`、`docs/ASSET_SOURCES.md`、`docs/VALIDATION.md`。下载 SVG 及许可页位于 `public/assets/`。原输入保留原位；不会上传第三方服务。Remotion 对公司规模有许可限制，不是所有商用场景都永久免费，见所附锁定版许可；本次未使用付费服务。
 
 源码包包含项目源码、锁文件、素材、原音、文案、参考视频、分析报告和输出；不包含 node_modules、Python 虚拟环境和模型缓存。可通过上述命令重建。
+# V5 asset-based production
+
+V5 keeps the V3/V4 warm palette, scene logic, character motion and speech-aligned text, while using two official CC0 Open Peeps SVG portraits in semantically matched messaging scenes. Licensing and provenance are in `docs/V5.md` and `src/assets-v5.json`.
+
+```sh
+npm run prepare:v5
+npm run render:v5
+npm run verify:v5
+```
+
+The renderer reuses verified V4 chunks unaffected by V5 portrait overlays and renders only affected 45-second chunks. See [`output/emotion-v5-full.mp4`](output/emotion-v5-full.mp4) after production.

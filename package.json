@@ -17,7 +17,11 @@
     "prepare:v4": "work/venv/bin/python scripts/prepare-v4.py && python scripts/direct-v4.py",
     "render:v4": "node scripts/render-v4.mjs",
     "verify:v4": "work/venv/bin/python scripts/verify-v4.py",
-    "studio:v4": "remotion studio src/index-v4.ts"
+    "studio:v4": "remotion studio src/index-v4.ts",
+    "prepare:v5": "python scripts/prepare-v5.py",
+    "render:v5": "node scripts/render-v5.mjs",
+    "verify:v5": "work/venv/bin/python scripts/verify-v5.py",
+    "studio:v5": "remotion studio src/index-v5.ts"
   },
   "dependencies": {
     "@remotion/cli": "4.0.384",

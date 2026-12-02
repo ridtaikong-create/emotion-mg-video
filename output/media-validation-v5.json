@@ -1,0 +1,76 @@
+{
+  "mediaPassed": true,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "duration": "270.866667",
+    "nb_frames": "8126"
+  },
+  "audioDuration": "270.862993",
+  "audioWindows": [
+    {
+      "at": 1,
+      "correlation": 0.9941210746765137,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 135.4318365,
+      "correlation": 0.9998152852058411,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 262.863673,
+      "correlation": 0.9998247623443604,
+      "offsetSamples8k": 0
+    }
+  ],
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "bytes": 30948400,
+  "sha256": "9e79d14b1485c84b487e555200df1894d2fcb0f2b9423e3b3a409f3323340fc4",
+  "contactSheet": "output/emotion-v5-contact.jpg",
+  "segmentRecords": [
+    {
+      "start": 0,
+      "end": 1349,
+      "reusedFrom": "work/v4-render/f710aa5528829637/0.mp4"
+    },
+    {
+      "start": 1350,
+      "end": 2699,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 2700,
+      "end": 4049,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 4050,
+      "end": 5399,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 5400,
+      "end": 6749,
+      "reusedFrom": "work/v4-render/f710aa5528829637/5400.mp4"
+    },
+    {
+      "start": 6750,
+      "end": 8099,
+      "reusedFrom": "work/v4-render/f710aa5528829637/6750.mp4"
+    },
+    {
+      "start": 8100,
+      "end": 8125,
+      "reusedFrom": "work/v4-render/f710aa5528829637/8100.mp4"
+    }
+  ]
+}

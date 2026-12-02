@@ -1,0 +1,61 @@
+{
+  "key": "b52b7e44a8b34336",
+  "root": "work/v5-render/b52b7e44a8b34336",
+  "segments": [
+    "work/v5-render/b52b7e44a8b34336/0.mp4",
+    "work/v5-render/b52b7e44a8b34336/1350.mp4",
+    "work/v5-render/b52b7e44a8b34336/2700.mp4",
+    "work/v5-render/b52b7e44a8b34336/4050.mp4",
+    "work/v5-render/b52b7e44a8b34336/5400.mp4",
+    "work/v5-render/b52b7e44a8b34336/6750.mp4",
+    "work/v5-render/b52b7e44a8b34336/8100.mp4"
+  ],
+  "segmentFrames": 1350,
+  "records": [
+    {
+      "start": 0,
+      "end": 1349,
+      "reusedFrom": "work/v4-render/f710aa5528829637/0.mp4"
+    },
+    {
+      "start": 1350,
+      "end": 2699,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 2700,
+      "end": 4049,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 4050,
+      "end": 5399,
+      "rendered": "V5 with Open Peeps role portraits"
+    },
+    {
+      "start": 5400,
+      "end": 6749,
+      "reusedFrom": "work/v4-render/f710aa5528829637/5400.mp4"
+    },
+    {
+      "start": 6750,
+      "end": 8099,
+      "reusedFrom": "work/v4-render/f710aa5528829637/6750.mp4"
+    },
+    {
+      "start": 8100,
+      "end": 8125,
+      "reusedFrom": "work/v4-render/f710aa5528829637/8100.mp4"
+    }
+  ],
+  "duration": 270.863673,
+  "frames": 8126,
+  "fps": 30,
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "cacheKey": "c0f6699b4fd3ddb2",
+  "assetManifest": "src/assets-v5.json",
+  "pipeline": "V3/V4 semantic storyboard and within-scene timeline; Open Peeps prebuilt portrait assets in conversational phone scenes"
+}

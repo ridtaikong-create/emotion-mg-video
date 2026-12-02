@@ -1,0 +1,11 @@
+import React from 'react';
+import {AbsoluteFill,Audio,Composition,Sequence,staticFile,useCurrentFrame} from 'remotion';
+import {SceneV5} from './SceneV5';
+import {V5Shot} from './V5Types';
+import shotsData from './storyboard-v5.json';
+import subs from './subtitles-v5.json';
+import meta from './video-v5.json';
+const shots=shotsData as V5Shot[];
+const Captions=()=>{const t=useCurrentFrame()/30,s=subs.find(x=>t>=x.start&&t<x.end+.04);return s?<div style={{position:'absolute',left:72,right:72,top:1580,textAlign:'center',fontFamily:'Noto Sans CJK SC,sans-serif',fontSize:43,lineHeight:1.6,fontWeight:700,color:'#614638'}}>{s.chars.map((c,i)=><span key={i} style={{color:t>=c.start?'#614638':'#9b856e',borderBottom:t>=c.start&&t<c.end?'3px solid #c87650':'none'}}>{c.text}</span>)}</div>:null};
+const Film=()=> <AbsoluteFill style={{background:'#f4ebdd'}}>{shots.map((s,i)=><Sequence key={s.id} from={Math.round(s.start*30)} durationInFrames={Math.min(meta.frames,Math.round(s.end*30)+16)-Math.round(s.start*30)}><SceneV5 shot={s} index={i} total={shots.length}/></Sequence>)}<Captions/><Audio src={staticFile('audio.mp3')}/></AbsoluteFill>;
+export const RootV5=()=> <Composition id="EmotionV5" component={Film} durationInFrames={meta.frames} fps={30} width={1080} height={1920}/>;
