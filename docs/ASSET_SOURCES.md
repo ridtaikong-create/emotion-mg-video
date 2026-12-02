@@ -13,5 +13,6 @@
 | lottie-web | https://github.com/airbnb/lottie-web | MIT；只使用播放器，不把所有示例资产视为 MIT。 |
 | faster-whisper / CTranslate2 | https://github.com/SYSTRAN/faster-whisper / https://github.com/OpenNMT/CTranslate2 | MIT；本地 CPU int8 推理。模型 Systran/faster-whisper-base，下载自 Hugging Face，不使用在线识别 API。 |
 | Noto Sans CJK（环境字体） | https://github.com/notofonts/noto-cjk | SIL OFL 1.1，环境已安装；源码包不附字体二进制，运行说明给出安装要求。 |
+| Open Peeps bust SVG（V5） | https://openpeeps.com/ / Pablo Stanley，官方包中的 `Templates/Bust/peep-11.svg`（女）与 `peep-4.svg`（男） | 官方声明 CC0 1.0，允许商业使用、修改及分发；将黑/白主色转为暖棕 `#614638` / 米白 `#f4ebdd`。缓存的可用文件为 `public/assets/open-peeps/{woman-11,man-4}.svg`，来源、源文件名、角色语义标签及文件 SHA-256 在 `src/assets-v5.json`。仅在匹配的聊天/未回复手机镜头内作为对话头像，未将它们包装成独立素材库售卖。官方授权页：https://creativecommons.org/publicdomain/zero/1.0/ 。|
 
 外部网站中的「免费」不等于任意素材可商用。本项目只整合上表已确认来源的 SVG，不下载收费模板或依赖账户登录的素材。

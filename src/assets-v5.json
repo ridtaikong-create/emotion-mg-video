@@ -1,0 +1,47 @@
+{
+  "source": "https://openpeeps.com/",
+  "creator": "Pablo Stanley",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "downloadPage": "https://pablostanley.gumroad.com/l/openpeeps",
+  "retrievedVia": "official Open Peeps download link",
+  "cachedArchiveSha256": "ad7c0d6bfaedf912a37e75aa90c52a09011804e6ae0ccd93b5b5ee9735768212",
+  "assets": [
+    {
+      "id": "openpeeps-woman-11",
+      "source": "Flat Assets/Templates/Bust/peep-11.svg",
+      "path": "woman-11.svg",
+      "tags": [
+        "woman",
+        "chat",
+        "listen",
+        "relationship",
+        "portrait"
+      ],
+      "role": "woman",
+      "palette": {
+        "#000000": "#614638",
+        "#FFFFFF": "#f4ebdd"
+      },
+      "sha256": "1af3aae9332e475afe5cb766cb203bb3cbac23a8f797e385cd42166253f32987"
+    },
+    {
+      "id": "openpeeps-man-4",
+      "source": "Flat Assets/Templates/Bust/peep-4.svg",
+      "path": "man-4.svg",
+      "tags": [
+        "man",
+        "chat",
+        "listen",
+        "relationship",
+        "portrait"
+      ],
+      "role": "man",
+      "palette": {
+        "#000000": "#614638",
+        "#FFFFFF": "#f4ebdd"
+      },
+      "sha256": "9e353d153370fdad35ee0dcc357c53ed4976e1a0e869be49274be84c947e293c"
+    }
+  ]
+}
