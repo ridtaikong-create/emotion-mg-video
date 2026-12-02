@@ -1,0 +1,25 @@
+{
+  "remoteBranch": "main",
+  "remoteInputCommits": {
+    "audio.mp3": "32543700ec37466a2277c187312660395ef3d2c1",
+    "script.txt": "0290e33972fe4043242aadf79f381b1278ed4e37"
+  },
+  "verifiedFrom": "origin/main after fetch",
+  "audio": {
+    "sha256": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "bytes": 4335568,
+    "durationSeconds": 270.863673,
+    "matchesPriorV5AudioBytes": true
+  },
+  "script": {
+    "sha256": "fce6af12de5eb1b07081996b06efdf26f453745330246255b2ec323cc1908f75",
+    "bytes": 5481,
+    "characters": 1831,
+    "opening": "感情中想和好就不要着急去解决问题，记住不要在双方关系都很紧绷的情况下去解决问题。今天咱们聊的这个点特别关键，也特别容易被忽略，基本上99%想挽回的人都会踩这个坑，尤其是那些还抱着我们有矛盾就好好沟通一",
+    "ending": "感的问题，先放下你的解释欲，证明欲、求和欲，哪怕你再不甘心，再委屈，都别急着去掏心掏肺。等你先修好了关系，再谈那些伤害、矛盾、误会才有意义，先让他想靠近你，才有资格谈未来的你们。但还是那句话，我举的是例子，不要套模板。人的心里是瞬息万变的,永远要根据情况随时调整策略,而且分寸的把握是需要控制好的。\n",
+    "previousV5Sha256": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5",
+    "sameAsPreviousV5Text": false,
+    "contentDiffVsPrior": "Two punctuation substitutions in final sentence; accepted for this run per user instruction."
+  },
+  "acceptance": "User explicitly instructed to treat the latest uploaded pair as the V6 input after verification."
+}

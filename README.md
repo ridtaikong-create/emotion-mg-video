@@ -85,3 +85,16 @@ npm run verify:v5
 ```
 
 The renderer reuses verified V4 chunks unaffected by V5 portrait overlays and renders only affected 45-second chunks. See [`output/emotion-v5-full.mp4`](output/emotion-v5-full.mp4) after production.
+
+# V6 semantic direction
+
+V6 reads the full script into 47 authored semantic direction sections before using fresh local Whisper timings to place them. It separates captions, concepts and scene events; checks scene/action/effect coverage before rendering; and keys chunk caches to the current inputs and render sources. It reuses the V3 warm palette and articulated characters.
+
+```sh
+npm run prepare:v6
+npm run typecheck
+npm run render:v6
+npm run verify:v6
+```
+
+The V6 deliverables are `output/emotion-v6-full.mp4`, `output/storyboard-v6.json`, `output/semantic-analysis-v6.json`, `output/input-verification-v6.json`, `output/scene-usage-report-v6.json`, `output/quality-report-v6.json`, and `output/emotion-v6-frames.jpg`. The verification report notes that player UI playback was unavailable in this render environment; continuous excerpts were decoded and inspected as sequential frames and checked at 5 fps for low-motion runs.

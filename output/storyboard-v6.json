@@ -1,0 +1,2264 @@
+[
+  {
+    "id": "v6-001",
+    "start": 0.0,
+    "end": 6.0,
+    "semanticClaim": "先降关系压力，再讨论问题",
+    "concept": "关系修复顺序",
+    "sourceAnchor": "感情中想和好就不要着急去解决问题",
+    "scene": "flow",
+    "characters": [],
+    "action": "think",
+    "effect": "flow",
+    "visualEvents": [
+      {
+        "at": 0.0,
+        "sourceText": "感情中想和好就不要着急去解决",
+        "visualChange": "两人之间关系温度偏低；降压顺序线从“紧绷”移动到“情绪缓和”，保留两人和温度轨迹",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 2.68,
+        "sourceText": "记住不要在双方关系都很紧绷的",
+        "visualChange": "两人之间关系温度偏低；降压顺序线从“紧绷”移动到“情绪缓和”，保留两人和温度轨迹",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 4.58,
+        "sourceText": "情况下去解决问题",
+        "visualChange": "两人之间关系温度偏低；降压顺序线从“紧绷”移动到“情绪缓和”，保留两人和温度轨迹",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "关系修复顺序"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-002",
+    "start": 6.0,
+    "end": 12.54,
+    "semanticClaim": "本段将拆解挽回中常见的沟通误区",
+    "concept": "核心误区",
+    "sourceAnchor": "今天咱们聊的这个点特别关键",
+    "scene": "face",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 6.0,
+        "sourceText": "今天咱们聊的这个点特别关键",
+        "visualChange": "从两人关系拉远，推进到一方准备开口的面部近景",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 9.46,
+        "sourceText": "基本上99想挽回的人都会踩这",
+        "visualChange": "从两人关系拉远，推进到一方准备开口的面部近景",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 11.91,
+        "sourceText": "个坑",
+        "visualChange": "从两人关系拉远，推进到一方准备开口的面部近景",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "核心误区"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-003",
+    "start": 12.54,
+    "end": 16.52,
+    "semanticClaim": "先把矛盾摆出来谈，并不等于双方都准备好沟通",
+    "concept": "沟通准备度",
+    "sourceAnchor": "尤其是那些还抱着我们有矛盾",
+    "scene": "split",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "talk",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 12.54,
+        "sourceText": "尤其是那些还抱着我们有矛盾就",
+        "visualChange": "左右双方准备度不同；只让一方的对话气泡出现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 14.48,
+        "sourceText": "好好沟通一下这种想法的朋友",
+        "visualChange": "左右双方准备度不同；只让一方的对话气泡出现",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "沟通准备度"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-004",
+    "start": 16.52,
+    "end": 17.94,
+    "semanticClaim": "展示理想化的和好想象",
+    "concept": "理想化想象",
+    "sourceAnchor": "我想先问你一个问题",
+    "scene": "inner",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 16.52,
+        "sourceText": "我想先问你一个问题",
+        "visualChange": "从提问者视线进入想象泡泡，另一人由远处进入",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "理想化想象"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-005",
+    "start": 17.94,
+    "end": 26.42,
+    "semanticClaim": "假设解释清楚、道歉就会自动换来原谅",
+    "concept": "解释换原谅",
+    "sourceAnchor": "你是不是觉得只要你俩把当初的矛盾摆在桌面上",
+    "scene": "comparison",
+    "characters": [],
+    "action": "explain",
+    "effect": "flow",
+    "visualEvents": [
+      {
+        "at": 17.94,
+        "sourceText": "你是不是觉得只要你俩把当初的",
+        "visualChange": "桌面矛盾卡逐张出现，接近对方的手伸出但未触及",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 21.5,
+        "sourceText": "想明白",
+        "visualChange": "桌面矛盾卡逐张出现，接近对方的手伸出但未触及",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 22.64,
+        "sourceText": "他就会原谅",
+        "visualChange": "桌面矛盾卡逐张出现，接近对方的手伸出但未触及",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 24.42,
+        "sourceText": "你们就能顺理成章的重归于好",
+        "visualChange": "桌面矛盾卡逐张出现，接近对方的手伸出但未触及",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "解释换原谅"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-006",
+    "start": 26.42,
+    "end": 34.44,
+    "semanticClaim": "指出这种理解仍停留在理想模型",
+    "concept": "理想模型",
+    "sourceAnchor": "如果你是这么想的",
+    "scene": "brainfog",
+    "characters": [],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 26.42,
+        "sourceText": "如果你是这么想的",
+        "visualChange": "完美对话泡泡褪色，现实人物轮廓显现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 28.5,
+        "sourceText": "你现在对感情的理解还停留在一",
+        "visualChange": "完美对话泡泡褪色，现实人物轮廓显现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 31.28,
+        "sourceText": "非常理想化的阶段",
+        "visualChange": "完美对话泡泡褪色，现实人物轮廓显现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 32.68,
+        "sourceText": "而且你一定会发现一个现象",
+        "visualChange": "完美对话泡泡褪色，现实人物轮廓显现",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "理想模型"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-007",
+    "start": 34.44,
+    "end": 40.62,
+    "semanticClaim": "解释增加时，对方态度反而转冷",
+    "concept": "追近与退避",
+    "sourceAnchor": "你越想跟对方解释",
+    "scene": "chase",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "reach",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 34.44,
+        "sourceText": "你越想跟对方解释",
+        "visualChange": "男生前倾靠近，女生后退，地面距离线拉长",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 36.76,
+        "sourceText": "那边的态度就越冷淡",
+        "visualChange": "男生前倾靠近，女生后退，地面距离线拉长",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 39.26,
+        "sourceText": "疏远你",
+        "visualChange": "男生前倾靠近，女生后退，地面距离线拉长",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 40.04,
+        "sourceText": "是不是",
+        "visualChange": "男生前倾靠近，女生后退，地面距离线拉长",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "追近与退避"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-008",
+    "start": 40.62,
+    "end": 43.02,
+    "semanticClaim": "从表面争论切到关系机制",
+    "concept": "机制转折",
+    "sourceAnchor": "那问题到底出在哪儿",
+    "scene": "face",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "look-up",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 40.62,
+        "sourceText": "那问题到底出在哪儿",
+        "visualChange": "镜头从对话气泡推进到两人之间的空间",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 42.06,
+        "sourceText": "其实就一个点",
+        "visualChange": "镜头从对话气泡推进到两人之间的空间",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "机制转折"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-009",
+    "start": 43.02,
+    "end": 44.44,
+    "semanticClaim": "先恢复关系温度，再进入问题讨论",
+    "concept": "修复顺序",
+    "sourceAnchor": "你搞错了复合的顺序",
+    "scene": "flow",
+    "characters": [],
+    "action": "explain",
+    "effect": "flow",
+    "visualEvents": [
+      {
+        "at": 43.02,
+        "sourceText": "你搞错了复合的顺序",
+        "visualChange": "旧顺序箭头断开，新顺序沿温度计逐段点亮",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "修复顺序"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-010",
+    "start": 44.44,
+    "end": 46.72,
+    "semanticClaim": "呈现错误路径：谈问题、要求结论、立刻和好",
+    "concept": "错误路径",
+    "sourceAnchor": "你以为沟通到解决问题再到和好",
+    "scene": "comparison",
+    "characters": [],
+    "action": "backoff",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 44.44,
+        "sourceText": "你以为沟通到解决问题再到和好",
+        "visualChange": "三张步骤卡由左至右推进，最后节点被屏障挡住",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "错误路径"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-011",
+    "start": 46.72,
+    "end": 54.64,
+    "semanticClaim": "正确路径先建立接触安全感，再谈内容",
+    "concept": "先升温再解决",
+    "sourceAnchor": "但现实的逻辑是关系升温到情绪缓和",
+    "scene": "energy",
+    "characters": [
+      "woman"
+    ],
+    "action": "reach",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 46.72,
+        "sourceText": "但现实的逻辑是关系升温到情绪",
+        "visualChange": "温度条由低向中段回升，人物距离同步缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 49.68,
+        "sourceText": "才到解决问题",
+        "visualChange": "温度条由低向中段回升，人物距离同步缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 52.6,
+        "sourceText": "其实忽略了一个最重要的前提",
+        "visualChange": "温度条由低向中段回升，人物距离同步缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 54.48,
+        "sourceText": "就是沟通是双向的",
+        "visualChange": "温度条由低向中段回升，人物距离同步缩短",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "先升温再解决"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-012",
+    "start": 54.64,
+    "end": 59.82,
+    "semanticClaim": "只有双方都愿意参与，沟通才成立",
+    "concept": "双向意愿",
+    "sourceAnchor": "沟通是双向的",
+    "scene": "split",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "talk",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 54.64,
+        "sourceText": "就是沟通是双向的",
+        "visualChange": "两侧各自出现一条可往返的箭头，一侧暂时停止",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 56.88,
+        "sourceText": "对方就得听",
+        "visualChange": "两侧各自出现一条可往返的箭头，一侧暂时停止",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 58.84,
+        "sourceText": "对方就得原谅你",
+        "visualChange": "两侧各自出现一条可往返的箭头，一侧暂时停止",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "双向意愿"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-013",
+    "start": 59.82,
+    "end": 65.14,
+    "semanticClaim": "关系破裂后，对方可能先启动自我保护",
+    "concept": "自我保护",
+    "sourceAnchor": "尤其是在你们关系已经破裂",
+    "scene": "shield",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 59.82,
+        "sourceText": "尤其是在你们关系已经破裂",
+        "visualChange": "盾牌沿人物前方生成，人物转身避开视线",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 63.2,
+        "sourceText": "逃避你",
+        "visualChange": "盾牌沿人物前方生成，人物转身避开视线",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 63.86,
+        "sourceText": "甚至厌倦你的时候",
+        "visualChange": "盾牌沿人物前方生成，人物转身避开视线",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "自我保护"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-014",
+    "start": 65.14,
+    "end": 70.66,
+    "semanticClaim": "对方听到的是旧模式再次出现",
+    "concept": "旧模式重现",
+    "sourceAnchor": "你单方面的沟通在对方那边听起来",
+    "scene": "phonefeed",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "phone",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 65.14,
+        "sourceText": "你单方面的沟通在对方那边听起",
+        "visualChange": "手机气泡进入，重复消息堆叠；对方头像逐渐缩小退出",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 68.38,
+        "sourceText": "你还是老样子",
+        "visualChange": "手机气泡进入，重复消息堆叠；对方头像逐渐缩小退出",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 69.36,
+        "sourceText": "你怎么一点都不懂我",
+        "visualChange": "手机气泡进入，重复消息堆叠；对方头像逐渐缩小退出",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "phone-close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "phone",
+      "emotionalState": "旧模式重现"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-015",
+    "start": 70.66,
+    "end": 73.6,
+    "semanticClaim": "急迫表达会被感受到为压力",
+    "concept": "表达压力",
+    "sourceAnchor": "你越急着解释",
+    "scene": "argument",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "argue",
+    "effect": "flame",
+    "visualEvents": [
+      {
+        "at": 70.66,
+        "sourceText": "你越急着解释",
+        "visualChange": "气泡变密，手势变急，情绪火焰只在说话者附近短促出现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 72.74,
+        "sourceText": "他越反感",
+        "visualChange": "气泡变密，手势变急，情绪火焰只在说话者附近短促出现",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "表达压力"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-016",
+    "start": 73.6,
+    "end": 79.5,
+    "semanticClaim": "此时的反复表达主要在缓解自己的焦虑",
+    "concept": "焦虑自我安抚",
+    "sourceAnchor": "其实你在做的是自我安慰",
+    "scene": "inner",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "cry",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 73.6,
+        "sourceText": "其实你在做的是自我安慰",
+        "visualChange": "人物独处，内心焦虑环绕，发出的消息停在屏幕边缘",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 77.04,
+        "sourceText": "不是沟通",
+        "visualChange": "人物独处，内心焦虑环绕，发出的消息停在屏幕边缘",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 78.72,
+        "sourceText": "而这个时候你的努力恰恰成了对",
+        "visualChange": "人物独处，内心焦虑环绕，发出的消息停在屏幕边缘",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "焦虑自我安抚"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-017",
+    "start": 79.5,
+    "end": 81.4,
+    "semanticClaim": "努力越密集，对方逃离负担的动力越强",
+    "concept": "负担累积",
+    "sourceAnchor": "你的努力恰恰成了对方的负担",
+    "scene": "chase",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "reach",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 79.5,
+        "sourceText": "而这个时候你的努力恰恰成了对",
+        "visualChange": "消息和道歉卡落在对方身前，对方后退并留下空间",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 80.58,
+        "sourceText": "方的负担",
+        "visualChange": "消息和道歉卡落在对方身前，对方后退并留下空间",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "负担累积"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-018",
+    "start": 81.4,
+    "end": 88.08,
+    "semanticClaim": "一方想终止高压，另一方继续追上去",
+    "concept": "追逃循环",
+    "sourceAnchor": "对方正在努力逃离情绪风暴",
+    "scene": "chase",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "walk",
+    "effect": "flame",
+    "visualEvents": [
+      {
+        "at": 81.4,
+        "sourceText": "对方正在努力逃离情绪风暴",
+        "visualChange": "人物沿相反方向移动，风暴中心留在追逐者一侧",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 84.84,
+        "sourceText": "不断去找他",
+        "visualChange": "人物沿相反方向移动，风暴中心留在追逐者一侧",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 86.72,
+        "sourceText": "咱们把这个问题解决",
+        "visualChange": "人物沿相反方向移动，风暴中心留在追逐者一侧",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "追逃循环"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-019",
+    "start": 88.08,
+    "end": 92.6,
+    "semanticClaim": "继续要求对方配合，会进一步形成施压",
+    "concept": "情绪施压",
+    "sourceAnchor": "对方已经不想面对你了",
+    "scene": "shield",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 88.08,
+        "sourceText": "对方已经不想面对你了",
+        "visualChange": "屏障变厚，人物尝试伸手后收回；避免拥抱式误读",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 91.32,
+        "sourceText": "这不是施压是什么",
+        "visualChange": "屏障变厚，人物尝试伸手后收回；避免拥抱式误读",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "情绪施压"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-020",
+    "start": 92.6,
+    "end": 98.6,
+    "semanticClaim": "用焦虑、哭泣和目的性语言求和会造成负担",
+    "concept": "焦虑式求和",
+    "sourceAnchor": "最糟糕的复合方式就是你情绪上头",
+    "scene": "argument",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "cry",
+    "effect": "flame",
+    "visualEvents": [
+      {
+        "at": 92.6,
+        "sourceText": "最糟糕的复合方式就是你情绪上",
+        "visualChange": "哭泣表情、连续气泡；对方明确后退，禁止修复动作",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 95.28,
+        "sourceText": "带着目的",
+        "visualChange": "哭泣表情、连续气泡；对方明确后退，禁止修复动作",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 97.22,
+        "sourceText": "然后一边哭一边说",
+        "visualChange": "哭泣表情、连续气泡；对方明确后退，禁止修复动作",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "焦虑式求和"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-021",
+    "start": 98.6,
+    "end": 104.82,
+    "semanticClaim": "展示带有情绪勒索感的典型话术",
+    "concept": "求和话术",
+    "sourceAnchor": "你告诉我我们怎么才能和好",
+    "scene": "phonefeed",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "talk",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 98.6,
+        "sourceText": "你告诉我",
+        "visualChange": "对话逐条弹出，最后消息无人接收并停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 100.46,
+        "sourceText": "和好吧",
+        "visualChange": "对话逐条弹出，最后消息无人接收并停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 101.98,
+        "sourceText": "我们还能不能回到从前",
+        "visualChange": "对话逐条弹出，最后消息无人接收并停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 103.54,
+        "sourceText": "你以为你是在求和",
+        "visualChange": "对话逐条弹出，最后消息无人接收并停留",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "phone-close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "phone",
+      "emotionalState": "求和话术"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-022",
+    "start": 104.82,
+    "end": 108.46,
+    "semanticClaim": "指出求和可能成为情绪压力，而非修复",
+    "concept": "勒索与逃离",
+    "sourceAnchor": "其实你是在情绪勒索对方",
+    "scene": "chase",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 104.82,
+        "sourceText": "其实你是在情绪勒索对方",
+        "visualChange": "求和气泡变成压迫圈，对方从圈边离开",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 107.38,
+        "sourceText": "而且越逃越远",
+        "visualChange": "求和气泡变成压迫圈，对方从圈边离开",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "勒索与逃离"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-023",
+    "start": 108.46,
+    "end": 114.04,
+    "semanticClaim": "承认现实问题存在，但时机仍需判断",
+    "concept": "问题存在",
+    "sourceAnchor": "有些人还会说可我们的问题真的需要解决",
+    "scene": "split",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 108.46,
+        "sourceText": "有些人还会说",
+        "visualChange": "两张问题卡留在画面，人物暂不伸手处理",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 111.34,
+        "sourceText": "不沟通怎么解决",
+        "visualChange": "两张问题卡留在画面，人物暂不伸手处理",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 112.42,
+        "sourceText": "我告诉你一个扎心的实话",
+        "visualChange": "两张问题卡留在画面，人物暂不伸手处理",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "问题存在"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-024",
+    "start": 114.04,
+    "end": 117.16,
+    "semanticClaim": "若对方不愿继续关系，谈具体争议不会启动修复",
+    "concept": "修复意愿缺失",
+    "sourceAnchor": "在对方已经不想爱你",
+    "scene": "split",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "look-down",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 114.04,
+        "sourceText": "在对方已经不想爱你",
+        "visualChange": "对方转身，议题卡留在两人之间无人触碰",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 115.44,
+        "sourceText": "不想继续这段关系的时候",
+        "visualChange": "对方转身，议题卡留在两人之间无人触碰",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "修复意愿缺失"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-025",
+    "start": 117.16,
+    "end": 132.46,
+    "semanticClaim": "此时被对方感受到的是相处压力本身",
+    "concept": "相处压力",
+    "sourceAnchor": "你就是他最想解决的问题",
+    "scene": "face",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "sad",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 117.16,
+        "sourceText": "你就是他最想解决的问题",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 120.28,
+        "sourceText": "而是你这个人本身",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 122.28,
+        "sourceText": "让他累",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 124.0,
+        "sourceText": "你这时候非要就着过去的问题去",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 126.3,
+        "sourceText": "根本就是在给对方持续施压",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 129.16,
+        "sourceText": "你看吧",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 131.06,
+        "sourceText": "还得你来配合我处理",
+        "visualChange": "镜头从争议清单转到疲惫表情，再回到两人距离",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "相处压力"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-026",
+    "start": 132.46,
+    "end": 139.88,
+    "semanticClaim": "对方回复意愿降低时，谈判没有有效入口",
+    "concept": "回复意愿",
+    "sourceAnchor": "对方连回你的消息都没耐心",
+    "scene": "unreplied",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "phone",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 132.46,
+        "sourceText": "对方连回你的消息都没耐心",
+        "visualChange": "手机消息显示未读/未回，发信者手停下",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 135.5,
+        "sourceText": "怎么可能有结果",
+        "visualChange": "手机消息显示未读/未回，发信者手停下",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 138.4,
+        "sourceText": "你们之间的问题就越多",
+        "visualChange": "手机消息显示未读/未回，发信者手停下",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "phone-close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "phone",
+      "emotionalState": "回复意愿"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-027",
+    "start": 139.88,
+    "end": 143.68,
+    "semanticClaim": "施压力度增加，关系距离继续扩大",
+    "concept": "关系排斥",
+    "sourceAnchor": "你越想修复感情他就越想把你",
+    "scene": "chase",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "walk",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 139.88,
+        "sourceText": "你越想修复感情",
+        "visualChange": "人物从同一生活空间的两端向外移动",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 143.02,
+        "sourceText": "出去",
+        "visualChange": "人物从同一生活空间的两端向外移动",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "关系排斥"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-028",
+    "start": 143.68,
+    "end": 146.3,
+    "semanticClaim": "转入解释情绪高压如何抑制修复意愿",
+    "concept": "高压机制",
+    "sourceAnchor": "你知道这背后的底层逻辑是什么吗",
+    "scene": "face",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 143.68,
+        "sourceText": "你知道这背后的底层逻辑是什么",
+        "visualChange": "镜头从人物推近至压力示意，再展示缓冲空间",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 145.6,
+        "sourceText": "啊",
+        "visualChange": "镜头从人物推近至压力示意，再展示缓冲空间",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 145.98,
+        "sourceText": "就是你没给这段关系一个喘息和",
+        "visualChange": "镜头从人物推近至压力示意，再展示缓冲空间",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "高压机制"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-029",
+    "start": 146.3,
+    "end": 153.14,
+    "semanticClaim": "关系需要短暂停顿以降低唤起水平",
+    "concept": "缓冲空间",
+    "sourceAnchor": "你没给这段关系一个喘息和缓冲的空间",
+    "scene": "rest",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 146.3,
+        "sourceText": "就是你没给这段关系一个喘息和",
+        "visualChange": "人物停止追逐，空白距离成为明确的安全缓冲区",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 149.12,
+        "sourceText": "你太急了",
+        "visualChange": "人物停止追逐，空白距离成为明确的安全缓冲区",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 151.76,
+        "sourceText": "赶紧和好",
+        "visualChange": "人物停止追逐，空白距离成为明确的安全缓冲区",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 152.58,
+        "sourceText": "但你忽略了人在情绪高压",
+        "visualChange": "人物停止追逐，空白距离成为明确的安全缓冲区",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "缓冲空间"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-030",
+    "start": 153.14,
+    "end": 162.52,
+    "semanticClaim": "高压时期缺少主动修复意愿",
+    "concept": "高压无修复意愿",
+    "sourceAnchor": "人在情绪高压关系破裂的状态下",
+    "scene": "energy",
+    "characters": [
+      "woman"
+    ],
+    "action": "look-down",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 153.14,
+        "sourceText": "但你忽略了人在情绪高压",
+        "visualChange": "情绪能量条处于低位，修复节点暂不点亮",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 155.66,
+        "sourceText": "是没有任何修复意愿的",
+        "visualChange": "情绪能量条处于低位，修复节点暂不点亮",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 158.4,
+        "sourceText": "不是你讲的不清楚",
+        "visualChange": "情绪能量条处于低位，修复节点暂不点亮",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 161.62,
+        "sourceText": "于白说",
+        "visualChange": "情绪能量条处于低位，修复节点暂不点亮",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 162.42,
+        "sourceText": "而你反复去说",
+        "visualChange": "情绪能量条处于低位，修复节点暂不点亮",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "高压无修复意愿"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-031",
+    "start": 162.52,
+    "end": 168.46,
+    "semanticClaim": "重复行为加速关系耗竭",
+    "concept": "重复消耗",
+    "sourceAnchor": "你反复去说去解释去道歉",
+    "scene": "cycle",
+    "characters": [],
+    "action": "talk",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 162.52,
+        "sourceText": "而你反复去说",
+        "visualChange": "解释、道歉、表态形成循环，循环速度逐渐加快",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 164.24,
+        "sourceText": "去道歉",
+        "visualChange": "解释、道歉、表态形成循环，循环速度逐渐加快",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 165.62,
+        "sourceText": "在他眼里就是一种无休止的消耗",
+        "visualChange": "解释、道歉、表态形成循环，循环速度逐渐加快",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 167.86,
+        "sourceText": "说到底",
+        "visualChange": "解释、道歉、表态形成循环，循环速度逐渐加快",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "重复消耗"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-032",
+    "start": 168.46,
+    "end": 183.48,
+    "semanticClaim": "区分自我安抚与双向修复",
+    "concept": "安抚不等于修复",
+    "sourceAnchor": "你不是在修复关系你是在缓解自己心里的不安",
+    "scene": "split",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "think",
+    "effect": "thought",
+    "visualEvents": [
+      {
+        "at": 168.46,
+        "sourceText": "你不是在修复关系",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 171.54,
+        "sourceText": "你是在害怕失去",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 174.64,
+        "sourceText": "其实是在哄自己心安",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 178.36,
+        "sourceText": "那对方自然也会用抗拒和沉默来",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 181.16,
+        "sourceText": "所以听我一句劝",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 182.3,
+        "sourceText": "感情破裂的当下",
+        "visualChange": "画面左右对照：焦虑短暂下降，关系连接仍未恢复",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "split",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "安抚不等于修复"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-033",
+    "start": 183.48,
+    "end": 188.04,
+    "semanticClaim": "建议先减少主动施压并保留边界",
+    "concept": "降低存在感",
+    "sourceAnchor": "最该做的不是解决问题而是降低存在感",
+    "scene": "leave",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "walk",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 183.48,
+        "sourceText": "最该做的不是解决问题",
+        "visualChange": "人物主动退一步，画面保留联系通道而非消失",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 186.38,
+        "sourceText": "不是叫你彻底消失",
+        "visualChange": "人物主动退一步，画面保留联系通道而非消失",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 187.86,
+        "sourceText": "而是先退一步",
+        "visualChange": "人物主动退一步，画面保留联系通道而非消失",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "降低存在感"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-034",
+    "start": 188.04,
+    "end": 190.36,
+    "semanticClaim": "给予安全距离，不用彻底断联惩罚对方",
+    "concept": "缓冲带",
+    "sourceAnchor": "先退一步给彼此留出一个缓冲带",
+    "scene": "street",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "walk",
+    "effect": "arrows",
+    "visualEvents": [
+      {
+        "at": 188.04,
+        "sourceText": "而是先退一步",
+        "visualChange": "两人各自停在边界内，连接线保持但不拉扯",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 188.88,
+        "sourceText": "给彼此留出一个缓冲带",
+        "visualChange": "两人各自停在边界内，连接线保持但不拉扯",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "wide",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "缓冲带"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-035",
+    "start": 190.36,
+    "end": 198.92,
+    "semanticClaim": "先稳定状态，再判断是否有恢复意愿",
+    "concept": "先稳定再扶助",
+    "sourceAnchor": "就像一个人摔倒了不是立马拉他起来",
+    "scene": "rest",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "healing-heart",
+    "visualEvents": [
+      {
+        "at": 190.36,
+        "sourceText": "就像一个人摔倒了",
+        "visualChange": "一人坐下缓气，另一人保持陪伴距离，不强拉起身",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 192.76,
+        "sourceText": "而是先让他缓缓",
+        "visualChange": "一人坐下缓气，另一人保持陪伴距离，不强拉起身",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 194.66,
+        "sourceText": "痛",
+        "visualChange": "一人坐下缓气，另一人保持陪伴距离，不强拉起身",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 196.4,
+        "sourceText": "有恢复的意愿了",
+        "visualChange": "一人坐下缓气，另一人保持陪伴距离，不强拉起身",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 197.46,
+        "sourceText": "才可能重新站起来",
+        "visualChange": "一人坐下缓气，另一人保持陪伴距离，不强拉起身",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "先稳定再扶助"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-036",
+    "start": 198.92,
+    "end": 203.54,
+    "semanticClaim": "舒适感是重新进入交流的前提",
+    "concept": "先有舒适感",
+    "sourceAnchor": "你想复合别急着解决问题",
+    "scene": "cafe",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "approach",
+    "effect": "healing-heart",
+    "visualEvents": [
+      {
+        "at": 198.92,
+        "sourceText": "你想复合",
+        "visualChange": "两人从隔桌开始，身体朝向和视线逐渐打开",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 201.04,
+        "sourceText": "先让他对你有舒适感",
+        "visualChange": "两人从隔桌开始，身体朝向和视线逐渐打开",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 202.4,
+        "sourceText": "再谈下一步",
+        "visualChange": "两人从隔桌开始，身体朝向和视线逐渐打开",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "先有舒适感"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-037",
+    "start": 203.54,
+    "end": 212.92,
+    "semanticClaim": "舒适感表现为能正常说话、不再紧绷",
+    "concept": "舒适感",
+    "sourceAnchor": "什么是舒适感",
+    "scene": "chat",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "talk",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 203.54,
+        "sourceText": "什么是舒适感",
+        "visualChange": "简短、低压力的双向对话气泡依次出现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 206.24,
+        "sourceText": "一看到你就紧绷抗拒",
+        "visualChange": "简短、低压力的双向对话气泡依次出现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 209.62,
+        "sourceText": "不排斥你的存在",
+        "visualChange": "简短、低压力的双向对话气泡依次出现",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 212.84,
+        "sourceText": "而这种舒适感的前提一定是你先",
+        "visualChange": "简短、低压力的双向对话气泡依次出现",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "舒适感"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-038",
+    "start": 212.92,
+    "end": 221.72,
+    "semanticClaim": "先恢复自己的稳定与生活，再改变相处体验",
+    "concept": "先自我稳定",
+    "sourceAnchor": "这种舒适感的前提一定是你先从那个焦虑的状态里退出来",
+    "scene": "bedroom",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "stand-up",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 212.92,
+        "sourceText": "而这种舒适感的前提一定是你先",
+        "visualChange": "独处整理后走出房间，画面光线从局部扩展",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 216.64,
+        "sourceText": "把我要挽回他的执念放一放",
+        "visualChange": "独处整理后走出房间，画面光线从局部扩展",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 219.86,
+        "sourceText": "让他感受到你的变化和成熟",
+        "visualChange": "独处整理后走出房间，画面光线从局部扩展",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "先自我稳定"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-039",
+    "start": 221.72,
+    "end": 229.06,
+    "semanticClaim": "变化通过更稳定的回应和边界体现",
+    "concept": "行为变化",
+    "sourceAnchor": "你变得不再粘人了不再胡搅蛮缠",
+    "scene": "work",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "write",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 221.72,
+        "sourceText": "你变得不再粘人了",
+        "visualChange": "日常生活动作连续出现，手机放下，个人目标逐步完成",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 224.12,
+        "sourceText": "不再情绪化",
+        "visualChange": "日常生活动作连续出现，手机放下，个人目标逐步完成",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 227.04,
+        "sourceText": "产生诶",
+        "visualChange": "日常生活动作连续出现，手机放下，个人目标逐步完成",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 227.46,
+        "sourceText": "他是不是变了的想法",
+        "visualChange": "日常生活动作连续出现，手机放下，个人目标逐步完成",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "行为变化"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-040",
+    "start": 229.06,
+    "end": 231.78,
+    "semanticClaim": "对方观察到变化后，主动靠近才有可能发生",
+    "concept": "对方重新靠近",
+    "sourceAnchor": "这个时候他才有可能重新接近你",
+    "scene": "doorway",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "approach",
+    "effect": "healing-heart",
+    "visualEvents": [
+      {
+        "at": 229.06,
+        "sourceText": "这个时候",
+        "visualChange": "门口由一方先出现，另一方观察后迈近一步",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 231.42,
+        "sourceText": "有可能愿意听你说你曾经那些委",
+        "visualChange": "门口由一方先出现，另一方观察后迈近一步",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "对方重新靠近"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-041",
+    "start": 231.78,
+    "end": 238.56,
+    "semanticClaim": "双方重新具备倾听旧问题的空间",
+    "concept": "重新倾听",
+    "sourceAnchor": "愿意听你说你曾经那些委屈",
+    "scene": "cafe",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "talk",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 231.78,
+        "sourceText": "有可能愿意听你说你曾经那些委",
+        "visualChange": "同桌对坐，轮流发言，倾听者视线停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 233.9,
+        "sourceText": "遗憾",
+        "visualChange": "同桌对坐，轮流发言，倾听者视线停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 235.16,
+        "sourceText": "你才有可能真正坐下来",
+        "visualChange": "同桌对坐，轮流发言，倾听者视线停留",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 236.66,
+        "sourceText": "和你一起去面对曾经的问题",
+        "visualChange": "同桌对坐，轮流发言，倾听者视线停留",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "重新倾听"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-042",
+    "start": 238.56,
+    "end": 246.04,
+    "semanticClaim": "修复建立在情绪连接与心理靠近上",
+    "concept": "重新建立连接",
+    "sourceAnchor": "真正的复合不是靠解决问题解决出来的",
+    "scene": "heart",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "reach",
+    "effect": "healing-heart",
+    "visualEvents": [
+      {
+        "at": 238.56,
+        "sourceText": "真正的复合不是靠解决问题解决",
+        "visualChange": "断开的连接逐步补全，人物距离随之缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 241.16,
+        "sourceText": "而是靠重新建立情绪连接和心理",
+        "visualChange": "断开的连接逐步补全，人物距离随之缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 244.66,
+        "sourceText": "所以",
+        "visualChange": "断开的连接逐步补全，人物距离随之缩短",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 244.82,
+        "sourceText": "请你记住这句话",
+        "visualChange": "断开的连接逐步补全，人物距离随之缩短",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "重新建立连接"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-043",
+    "start": 246.04,
+    "end": 248.88,
+    "semanticClaim": "高敏感议题需要等关系更稳后再谈",
+    "concept": "议题时机",
+    "sourceAnchor": "别在关系最紧绷的时候去碰最敏感的问题",
+    "scene": "shield",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "shield",
+    "visualEvents": [
+      {
+        "at": 246.04,
+        "sourceText": "别在关系最紧绷的时候去碰最敏",
+        "visualChange": "敏感议题卡暂时收起，防御边缘减弱",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 248.08,
+        "sourceText": "感的问题",
+        "visualChange": "敏感议题卡暂时收起，防御边缘减弱",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "议题时机"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-044",
+    "start": 248.88,
+    "end": 255.06,
+    "semanticClaim": "减少证明和追问，避免把压力重新加回关系",
+    "concept": "停止证明与追问",
+    "sourceAnchor": "先放下你的解释欲证明欲求和欲",
+    "scene": "phone",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "backoff",
+    "effect": "messages",
+    "visualEvents": [
+      {
+        "at": 248.88,
+        "sourceText": "先放下你的解释欲",
+        "visualChange": "未发出的长消息被删除，输入框停在空白",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 250.88,
+        "sourceText": "求和欲",
+        "visualChange": "未发出的长消息被删除，输入框停在空白",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 252.82,
+        "sourceText": "再委屈",
+        "visualChange": "未发出的长消息被删除，输入框停在空白",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 253.5,
+        "sourceText": "都别急着去掏心掏肺",
+        "visualChange": "未发出的长消息被删除，输入框停在空白",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "phone-close",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "phone",
+      "emotionalState": "停止证明与追问"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-045",
+    "start": 255.06,
+    "end": 261.98,
+    "semanticClaim": "连接恢复后再讨论矛盾才更有意义",
+    "concept": "先连接再谈伤害",
+    "sourceAnchor": "等你先修好了关系再谈那些伤害",
+    "scene": "repair",
+    "characters": [
+      "woman",
+      "man"
+    ],
+    "action": "approach",
+    "effect": "healing-heart",
+    "visualEvents": [
+      {
+        "at": 255.06,
+        "sourceText": "等你先修好了关系",
+        "visualChange": "双方坐定，连接线稳定后，议题卡温和进入",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 257.52,
+        "sourceText": "矛盾",
+        "visualChange": "双方坐定，连接线稳定后，议题卡温和进入",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 259.12,
+        "sourceText": "先让他想靠近你",
+        "visualChange": "双方坐定，连接线稳定后，议题卡温和进入",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 260.44,
+        "sourceText": "才有资格谈未来的你们",
+        "visualChange": "双方坐定，连接线稳定后，议题卡温和进入",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "medium",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "先连接再谈伤害"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-046",
+    "start": 261.98,
+    "end": 264.94,
+    "semanticClaim": "策略取决于双方状态，需要灵活调整",
+    "concept": "按情境调整",
+    "sourceAnchor": "但还是那句话我举的是例子不要套模板",
+    "scene": "flow",
+    "characters": [],
+    "action": "think",
+    "effect": "flow",
+    "visualEvents": [
+      {
+        "at": 261.98,
+        "sourceText": "但还是那句话",
+        "visualChange": "多条路径显示可调整，不输出唯一固定步骤",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 263.98,
+        "sourceText": "不要套模板",
+        "visualChange": "多条路径显示可调整，不输出唯一固定步骤",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "按情境调整"
+    },
+    "fallback": false
+  },
+  {
+    "id": "v6-047",
+    "start": 264.94,
+    "end": 270.864,
+    "semanticClaim": "关系处理需要持续观察和把握分寸",
+    "concept": "观察与分寸",
+    "sourceAnchor": "人的心里是瞬息万变的",
+    "scene": "energy",
+    "characters": [
+      "woman"
+    ],
+    "action": "look-up",
+    "effect": "energy",
+    "visualEvents": [
+      {
+        "at": 264.94,
+        "sourceText": "人的心里是瞬息万变的永远要根",
+        "visualChange": "情绪指针随互动小幅变化，最终停在适度距离",
+        "eventType": "meaningfulSceneAction"
+      },
+      {
+        "at": 269.42,
+        "sourceText": "把握是需要控制好的",
+        "visualChange": "情绪指针随互动小幅变化，最终停在适度距离",
+        "eventType": "meaningfulSceneAction"
+      }
+    ],
+    "dialogue": [],
+    "composition": "diagram",
+    "transitionIn": "shared-prop-or-match-action",
+    "transitionOut": "carry-visual-state",
+    "carry": {
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "prop": "relationship-line",
+      "emotionalState": "观察与分寸"
+    },
+    "fallback": false
+  }
+]
