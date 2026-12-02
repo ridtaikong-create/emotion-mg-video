@@ -1,0 +1,14 @@
+import React from 'react';
+import {AbsoluteFill,Audio,Composition,Sequence,staticFile,useCurrentFrame} from 'remotion';
+import {Shot} from './Scene';
+import {SceneV2 as Scene} from './SceneV2';
+import {Pose} from './Character';
+import shots from './storyboard-v2.json';
+import subs from './subtitles-v2.json';
+const keywords=['巴纳姆效应','沟通','理解','焦虑','情绪','优点','认同'];
+const Captions=()=>{const f=useCurrentFrame(),t=f/30;const s=(subs as {start:number;end:number;text:string;chars:{text:string;start:number;end:number}[]}[]).find(s=>t>=s.start&&t<s.end+.09);return s?<div style={{position:'absolute',top:1532,left:76,right:76,textAlign:'center',fontFamily:'"Noto Sans CJK SC",sans-serif',fontWeight:700,fontSize:46,lineHeight:1.6,color:'#614638',textShadow:'0 3px 10px #fff8eb',letterSpacing:1}}>{s.chars.map((c,i)=>{const word=keywords.some(k=>s.text.includes(k)&&i>=s.text.indexOf(k)&&i<s.text.indexOf(k)+k.length);return <span key={i} style={{color:word?'#bc5c38':t>=c.start?'#614638':'#9d8b78',borderBottom:t>=c.start&&t<c.end?'3px solid #e6b992':'none'}}>{c.text}</span>})}</div>:null};
+const Film=()=> <AbsoluteFill>{(shots as Shot[]).map((s,i)=><Sequence key={i} from={Math.round(s.start*30)} durationInFrames={Math.round(s.end*30)-Math.round(s.start*30)}><Scene shot={s} index={i}/></Sequence>)}<Captions/><Audio src={staticFile('audio.mp3')}/></AbsoluteFill>;
+const poses:Pose[]=['chat','date','hug','argument','cold','breakup','phone','wait','anxious','sad','think','defense','chase','repair'];
+const labels=['男女聊天','日常约会','拥抱靠近','情侣争吵','冷战疏离','分手离开','查看手机','等待消息','焦虑不安','伤心落泪','独处思考','心理防御','追逃循环','关系修复'];
+const Gallery=()=> <AbsoluteFill>{poses.map((p,i)=><Sequence key={p} from={i*90} durationInFrames={90}><Scene shot={{start:i*3,end:i*3+3,scene:p,title:labels[i],accent:'人物动作素材库',note:'可复用 / 可配置',warm:['hug','repair'].includes(p)}} index={i}/></Sequence>)}</AbsoluteFill>;
+export const RootV2=()=> <><Composition id="EmotionV2" component={Film} durationInFrames={8602} fps={30} width={1080} height={1920}/><Composition id="SceneLibrary" component={Gallery} durationInFrames={poses.length*90} fps={30} width={1080} height={1920}/></>;
