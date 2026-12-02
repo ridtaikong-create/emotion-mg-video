@@ -1,0 +1,45 @@
+{
+  "mediaPassed": true,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "duration": "270.866667",
+    "nb_frames": "8126"
+  },
+  "audioDuration": "270.862993",
+  "audioWindows": [
+    {
+      "at": 1,
+      "correlation": 0.9941210746765137,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 135.4318365,
+      "correlation": 0.9998152852058411,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 262.863673,
+      "correlation": 0.9998248219490051,
+      "offsetSamples8k": 0
+    }
+  ],
+  "staticAnalysis": {
+    "captionRegionExcluded": true,
+    "fps": 1,
+    "pixelDifferenceMean": 3.5521483421325684,
+    "candidateLowChangeSpans": [],
+    "note": "Pixel motion is a screening heuristic; not proof of semantic value. Continuous playback review recorded separately."
+  },
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "bytes": 31535576,
+  "sha256": "e484a1c7e4e36118c81aab1103168570c5771072dc99ddbb4e6f83a7af77e50c"
+}

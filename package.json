@@ -13,7 +13,11 @@
     "studio:v2": "remotion studio src/index-v2.ts",
     "render:v3": "node scripts/render-v3.mjs",
     "studio:v3": "remotion studio src/index-v3.ts",
-    "verify:v3": "work/venv/bin/python scripts/verify-v3.py"
+    "verify:v3": "work/venv/bin/python scripts/verify-v3.py",
+    "prepare:v4": "work/venv/bin/python scripts/prepare-v4.py && python scripts/direct-v4.py",
+    "render:v4": "node scripts/render-v4.mjs",
+    "verify:v4": "work/venv/bin/python scripts/verify-v4.py",
+    "studio:v4": "remotion studio src/index-v4.ts"
   },
   "dependencies": {
     "@remotion/cli": "4.0.384",

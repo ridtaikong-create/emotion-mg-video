@@ -1,0 +1,32 @@
+{
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "duration": 270.863673,
+  "shots": 27,
+  "stages": 87,
+  "sceneSeconds": {
+    "flow": 37.47367299999999,
+    "split": 63.47000000000001,
+    "heart": 9.040000000000003,
+    "chat": 41.06,
+    "comparison": 13.619999999999997,
+    "shield": 28.34000000000001,
+    "argument": 8.099999999999994,
+    "phonefeed": 9.280000000000001,
+    "unreplied": 8.619999999999976,
+    "rest": 10.580000000000013,
+    "street": 10.240000000000009,
+    "work": 10.47999999999999,
+    "bedroom": 9.02000000000001,
+    "repair": 11.539999999999992
+  },
+  "longestStageSeconds": 4.6200000000000045,
+  "maxScheduledVisualEventGap": 3.1999999999999886,
+  "longGaps": [],
+  "sourceOnlyText": true,
+  "captionOnlyEventsCounted": false,
+  "method": "semantic lexicon scoring, phrase extraction, logical stage aggregation; visual events include in-scene emphasis reveals, action and effect progression; no diversity quota",
+  "passed": true
+}

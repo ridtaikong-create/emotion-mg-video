@@ -1,0 +1,67 @@
+{
+  "reviewMode": "actual shared Chrome HTML video playback, not only extracted stills",
+  "opening": {
+    "sourceGlobalRange": [
+      0,
+      20
+    ],
+    "observedPlayerTimes": [
+      0.04666,
+      6.312442,
+      17.636289,
+      20.066667
+    ],
+    "observations": [
+      "same information-diagram setting updates headline, staggered source-phrase cards and emphasis",
+      "split-view unfolds; current-stage bubbles verified after historical-text binding fix"
+    ]
+  },
+  "middle": {
+    "sourceGlobalRange": [
+      135,
+      155
+    ],
+    "observedPlayerTimes": [
+      0.269647,
+      16.704984
+    ],
+    "observations": [
+      "phone messages transition through rest/buffer setting into split-view"
+    ]
+  },
+  "negativeContextCorrection": {
+    "sourceGlobalRange": [
+      90,
+      108
+    ],
+    "observedPlayerTimes": [
+      4.779354,
+      11.243184,
+      18.1
+    ],
+    "observations": [
+      "coercive-reconciliation example displays split minds instead of embrace",
+      "headline and bubbles change from 最糟糕的复合方式 to 我们怎么才能和好 and then 而且越逃越远"
+    ]
+  },
+  "ending": {
+    "sourceGlobalRange": [
+      245,
+      270.866667
+    ],
+    "observedPlayerTimes": [
+      0.126404,
+      5.585514,
+      11.912998,
+      18.063372,
+      25.866667
+    ],
+    "ended": true,
+    "observations": [
+      "headlines update through 放下解释欲,修好关系,未来,调整策略",
+      "bedroom transitions to relationship connection and final process diagram; tail reaches ended state"
+    ]
+  },
+  "scope": "sampled continuous clips, not exhaustive human viewing of every second; no claim of manual phoneme-level listening verification",
+  "mediaSHA256": "e484a1c7e4e36118c81aab1103168570c5771072dc99ddbb4e6f83a7af77e50c"
+}

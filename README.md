@@ -1,3 +1,13 @@
+# V4：场景内随配音持续更新
+
+当前生产入口：`npm run prepare:v4`（当前音频全新本地识别和对齐）→ `npm run render:v4`（自动语义阶段编排、分段渲染和合成）→ `npm run verify:v4`（比例、原声波形、低变化扫描和抽帧）。`npm run studio:v4` 打开本轮时间轴。
+
+输出：`output/emotion-v4-full.mp4`、`output/storyboard-v4.json`、`output/scene-usage-v4.json`、`output/alignment-v4.json`、`output/media-validation-v4.json`。详见 `docs/V4.md`。输入、时长和源码均参与防缓存校验，不使用 V3 的本篇硬编码导演表。人物和暖色风格延续 V3。
+
+以下历史版本说明保留作项目文档。请使用上面的 V4 命令制作最新输入。
+
+---
+
 # V3：暖色 MG 情感叙事引擎
 
 当前版本：`npm run studio:v3` 预览；`npm run render:v3` 先执行分镜验收再渲染完整视频；`npm run verify:v3` 校验成片并提取 24 张均匀抽帧。
