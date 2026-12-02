@@ -21,7 +21,11 @@
     "prepare:v5": "python scripts/prepare-v5.py",
     "render:v5": "node scripts/render-v5.mjs",
     "verify:v5": "work/venv/bin/python scripts/verify-v5.py",
-    "studio:v5": "remotion studio src/index-v5.ts"
+    "studio:v5": "remotion studio src/index-v5.ts",
+    "prepare:v6": "work/venv/bin/python scripts/prepare-v4.py && work/venv/bin/python scripts/director-v6.py",
+    "render:v6": "node scripts/render-v6.mjs",
+    "verify:v6": "work/venv/bin/python scripts/verify-v6.py",
+    "studio:v6": "remotion studio src/index-v6.ts"
   },
   "dependencies": {
     "@remotion/cli": "4.0.384",

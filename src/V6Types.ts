@@ -1,0 +1,2 @@
+export type V6Event={at:number;sourceText:string;visualChange:string;eventType:string};
+export type V6Shot={id:string;start:number;end:number;semanticClaim:string;concept:string;sourceAnchor:string;scene:string;characters:string[];action:string;effect:string;visualEvents:V6Event[];dialogue:string[];composition:string;transitionIn:string;transitionOut:string;carry:{characters:string[];prop:string;emotionalState:string};fallback:boolean};

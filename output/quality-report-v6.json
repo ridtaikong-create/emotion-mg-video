@@ -1,0 +1,61 @@
+{
+  "inputAudioSha256": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+  "inputScriptSha256": "fce6af12de5eb1b07081996b06efdf26f453745330246255b2ec323cc1908f75",
+  "videoSha256": "b06577b61fcb57a8388f03d4518bdbf9e5069b35abb8b65aea498e32afc7f18d",
+  "durationSeconds": 270.866667,
+  "audioDurationSeconds": 270.863673,
+  "durationDifferenceSeconds": 0.003,
+  "resolution": "1080x1920",
+  "displayAspectRatio": "1080:1920",
+  "sampleAspectRatio": "1:1",
+  "fps": 30.0,
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "subtitleCharacters": 1641,
+  "subtitleCoverage": "entire script exact",
+  "lastCaptionEnd": 270.6,
+  "storyboardShots": 47,
+  "storyboardCoverageSeconds": 270.864,
+  "distinctScenes": 24,
+  "maxSceneShare": 0.1214,
+  "actions": 15,
+  "effects": 8,
+  "fallbackCount": 0,
+  "uniformPreview": "output/emotion-v6-frames.jpg",
+  "blackBorderSampleFraction": 0.0,
+  "continuousClipReview": [
+    "0-25 seconds",
+    "40-65 seconds",
+    "80-105 seconds"
+  ],
+  "continuousClipReviewStatus": "consecutive-frame visual review plus 5fps motion-difference audit; player UI unavailable after repeated tool timeouts",
+  "continuousMotionAudit": [
+    {
+      "clipSeconds": "0-25",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 1.155,
+      "p10ContentDifference": 0.206,
+      "meanChangedPixelFraction": 0.032,
+      "maxLowMotionRunSeconds": 5.4
+    },
+    {
+      "clipSeconds": "40-65",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 1.602,
+      "p10ContentDifference": 0.193,
+      "meanChangedPixelFraction": 0.0489,
+      "maxLowMotionRunSeconds": 2.6
+    },
+    {
+      "clipSeconds": "80-105",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 2.867,
+      "p10ContentDifference": 0.261,
+      "meanChangedPixelFraction": 0.0632,
+      "maxLowMotionRunSeconds": 3.4
+    }
+  ],
+  "alignmentSource": "fresh local Whisper word timing + canonical replacement intervals; omissions interpolated",
+  "passed": true
+}

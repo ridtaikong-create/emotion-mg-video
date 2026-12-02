@@ -1,0 +1,11 @@
+import React from 'react';
+import {AbsoluteFill,Audio,Composition,Sequence,staticFile,useCurrentFrame} from 'remotion';
+import {SceneV6} from './SceneV6';
+import {V6Shot} from './V6Types';
+import data from './storyboard-v6.json';
+import subs from './subtitles-v4.json';
+import meta from './video-v4.json';
+const shots=data as V6Shot[];
+const Captions=()=>{const t=useCurrentFrame()/30,s=subs.find(x=>t>=x.start&&t<x.end+.04);return s?<div style={{position:'absolute',left:64,right:64,top:1555,textAlign:'center',fontFamily:'Noto Sans CJK SC,sans-serif',fontSize:42,lineHeight:1.45,fontWeight:700,color:'#614638',textShadow:'0 2px 8px #f4ebdd'}}>{s.chars.map((c,i)=><span key={i} style={{color:t>=c.start?'#614638':'#9b856e',borderBottom:t>=c.start&&t<c.end?'3px solid #c87650':'none'}}>{c.text}</span>)}</div>:null};
+const Film=()=> <AbsoluteFill style={{background:'#f4ebdd'}}>{shots.map((s,i)=>{const from=Math.round(s.start*30)-(i?12:0),end=Math.min(meta.frames,Math.round(s.end*30));return <Sequence key={s.id} from={from} durationInFrames={Math.max(1,end-from)}><SceneV6 shot={s} index={i} total={shots.length}/></Sequence>})}<Captions/><Audio src={staticFile('audio.mp3')}/></AbsoluteFill>;
+export const RootV6=()=> <Composition id="EmotionV6" component={Film} durationInFrames={meta.frames} fps={30} width={1080} height={1920}/>;
