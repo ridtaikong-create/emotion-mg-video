@@ -1,3 +1,15 @@
+# V3：暖色 MG 情感叙事引擎
+
+当前版本：`npm run studio:v3` 预览；`npm run render:v3` 先执行分镜验收再渲染完整视频；`npm run verify:v3` 校验成片并提取 24 张均匀抽帧。
+
+主要输出：`output/emotion-v3-full.mp4`、`output/storyboard-v3.json`、`output/scene-usage-report.json`、`output/emotion-v3-contact.jpg`。新版本说明与 V2 根因分析见 `docs/V3.md`。
+
+当前文案采用逐段审阅的语义导演表；更换文案后必须重新指定叙事镜头，脚本哈希不符会停止渲染，避免未知内容统一回退客厅。统计同时给出场景 ID 和共享视觉家族，不以随机切换凑数量。人物暖色造型、原声及字幕时间轴沿用 V2。
+
+以下保留前期项目的安装和组件说明；V1/V2 入口仍可使用，默认 `npm run render` 为旧 30 秒示例，完整 V3 请使用上述专用命令。
+
+---
+
 # 情感 MG 动画生成系统
 
 本地 Remotion / React / SVG / Lottie 视频项目。当前交付为原始 `audio.mp3` 前 30 秒、1080×1920、30 fps、H.264 MP4；原音正常速度播放，无音效覆盖、无变速。完整配音约 155.38 秒，本阶段不渲染完整版。
