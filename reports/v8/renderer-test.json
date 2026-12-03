@@ -1,0 +1,44 @@
+{
+  "engine": "V8 object-level SceneGraph",
+  "fixtureFrames": [
+    0,
+    40,
+    60,
+    88,
+    120,
+    138,
+    160,
+    190
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "videoCodec": "h264",
+  "durationSeconds": 7.061333,
+  "distinctSampleDHashes": 8,
+  "wideToPhoneCloseHamming": 32,
+  "poseChangeHamming": 26,
+  "frameDHashes": {
+    "0": "208c884ce6e63104",
+    "40": "0046869627e3b318",
+    "60": "8040205010182422",
+    "88": "8040205010082422",
+    "120": "208c882ce6e67104",
+    "138": "208c886ce6e67104",
+    "160": "c0c010020606040c",
+    "190": "034303010d091834"
+  },
+  "visualChecklist": {
+    "sameRoomDifferentCameraCrop": "rendered; wide frame 40 vs phone close frame 60 differs",
+    "phoneHandAttachmentAndMessages": "see rendered phone close crop and frame-strip; same phone node carries appended messages",
+    "phoneDetachedAndReturnedToTable": "timeline fixture assertions plus frames 120/138",
+    "seatAnchorsAndZOrder": "rendered wide frame 0; characters use furniture seat anchors",
+    "sharedObjectTransition": "rendered frames 40-60 and 88-120; same phone object ID spans adjacent shots",
+    "differentDirectorLayouts": "wide, phone macro crop, return wide, portrait crop; rendered frames 0-190"
+  },
+  "contactSheet": "reports/v8/v8-renderer-test-contact.jpg",
+  "limitations": [
+    "2D cutout rig; no true 3D/back/profile view.",
+    "The fixture validates reusable engine behavior, not finished story direction."
+  ]
+}

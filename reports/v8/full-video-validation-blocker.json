@@ -1,0 +1,13 @@
+{
+  "requestedValidationVideos": [
+    "1.1",
+    "1.2"
+  ],
+  "status": "blocked-missing-original-inputs",
+  "reason": "The workspace contains one current root audio.mp3/script.txt pair. The two comparison renders exist as MP4s, but their two matching original audio/script pairs are not present. A rendered MP4 is not a safe substitute for its original script/audio.",
+  "actionTaken": "No full validation video was rendered with mismatched or reused source content.",
+  "requiredToContinue": [
+    "Upload the original audio.mp3 and script.txt pair for 1.1.",
+    "Upload the original audio.mp3 and script.txt pair for 1.2."
+  ]
+}
