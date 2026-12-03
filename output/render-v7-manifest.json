@@ -1,0 +1,19 @@
+{
+  "cacheKey": "2f3a1e09a96721c73d042c19",
+  "inputHashes": {
+    "audioHash": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+    "scriptHash": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2"
+  },
+  "duration": 155.376327,
+  "frames": 4662,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "segmentFrames": 1350,
+  "segments": [
+    "work/v7-render/2f3a1e09a96721c73d042c19/0.mp4",
+    "work/v7-render/2f3a1e09a96721c73d042c19/1350.mp4",
+    "work/v7-render/2f3a1e09a96721c73d042c19/2700.mp4",
+    "work/v7-render/2f3a1e09a96721c73d042c19/4050.mp4"
+  ]
+}

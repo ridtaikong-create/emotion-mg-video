@@ -1,3 +1,18 @@
+# V7：语义导演与道具状态演绎
+
+V7针对当前 `audio.mp3` / `script.txt` 重新生成分镜，保留V6暖色手账画风。43个语义镜头由文案锚点驱动，涵盖21种场景类型、14种动作和7种特效；手机示范对话与状态（草稿、删除、发送）由导演数据控制。
+
+```bash
+npm run prepare:v7
+npm run typecheck
+npm run render:v7
+npm run verify:v7
+```
+
+输出包括 `output/emotion-v7-full.mp4`、分镜、语义分析、输入校验、场景使用统计、质量报告和均匀抽帧。原始音频和文案不纳入V7交付提交；运行流程需在本地提供根目录 `audio.mp3` 与 `script.txt`。本轮未下载新素材，沿用已有角色和效果组件。
+
+---
+
 # V4：场景内随配音持续更新
 
 当前生产入口：`npm run prepare:v4`（当前音频全新本地识别和对齐）→ `npm run render:v4`（自动语义阶段编排、分段渲染和合成）→ `npm run verify:v4`（比例、原声波形、低变化扫描和抽帧）。`npm run studio:v4` 打开本轮时间轴。

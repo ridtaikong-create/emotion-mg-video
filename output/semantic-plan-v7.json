@@ -1,0 +1,1459 @@
+{
+  "sourceBranch": "workspace work snapshot (local file upload branch; not remote main)",
+  "sourceCommit": "b21191234e10f74404b14f5daadea3aad30c38af",
+  "inputHashes": {
+    "audio.mp3": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+    "script.txt": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2"
+  },
+  "previousInputComparison": {
+    "v6AudioSha256": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "v6ScriptSha256": "fce6af12de5eb1b07081996b06efdf26f453745330246255b2ec323cc1908f75",
+    "audioChanged": true,
+    "scriptChanged": true
+  },
+  "analysis": {
+    "theme": "以‘恋爱感’与保留主动权之间的张力为主线，拆解三组话术及其后续行为",
+    "narrativeArc": [
+      "夸张钩子与立场设定",
+      "提出三句示范",
+      "第一句：表达依恋后用行动留白",
+      "第二句：说明克制并见好就收",
+      "第三句：指出敷衍并设定回应方式",
+      "底线：戏剧表达不等于真实卑微或交出主动权"
+    ],
+    "roles": {
+      "narrator": "明川，画外讲解者",
+      "woman": "演示话术的女性角色；保留自我判断，不作为旁白替身",
+      "man": "情景演绎中的交往对象"
+    },
+    "semanticPolicy": "概念词提炼机制；字幕只承载配音。只有原文明确引用的示范台词才进入人物气泡，并标记为情景演绎。",
+    "negationAndContrast": [
+      "‘假装’是演绎框架，不把建议画成真实依附",
+      "表达亲近与行动留白形成反差",
+      "第三句的要求与最后‘不交出主动权’共同形成边界",
+      "结尾明确否定真实卑微讨好"
+    ],
+    "ethicalFraming": "本视频按原文作关系话术演示，示范消息是情景对白，不伪装成真实聊天记录。",
+    "fullTextReadBeforeDirection": true
+  },
+  "beats": [
+    {
+      "anchor": "假装恋爱脑才是让男人最上头最狠的必杀技",
+      "claim": "开场用强势说法抓住注意力，再揭示它是策略化表演",
+      "concept": "恋爱感的表演",
+      "scene": "face",
+      "action": "look-up",
+      "effect": "thought",
+      "composition": "portrait-closeup",
+      "transition": "ink-reveal",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "open-notebook",
+        "emotionalState": "confident"
+      },
+      "stages": [
+        "纸页翻开，女性角色看向观众",
+        "‘恋爱感’字样像手写批注出现",
+        "批注被圈起，提示这是表演策略"
+      ],
+      "eventTypes": [
+        "page",
+        "expression",
+        "annotation"
+      ],
+      "note": "以人物面部和笔记批注开场，不堆重复标题。"
+    },
+    {
+      "anchor": "这一招对所有男人都适用",
+      "claim": "原文用绝对化表达制造话术的‘必然有效’印象",
+      "concept": "绝对化承诺",
+      "scene": "comparison",
+      "action": "think",
+      "effect": "arrows",
+      "composition": "split-portrait",
+      "transition": "page-split",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "notebook-margin",
+        "emotionalState": "skeptical"
+      },
+      "stages": [
+        "多个不同男性剪影依次进入",
+        "统一的箭头被夸张拉长",
+        "旁注加问号，保留对绝对化说法的审视"
+      ],
+      "eventTypes": [
+        "silhouette",
+        "motion",
+        "annotation"
+      ],
+      "note": "把绝对承诺作为修辞呈现，不宣称真实普遍规律。"
+    },
+    {
+      "anchor": "我隐约预感到",
+      "claim": "叙述者转入预告，画面从口号转向一次具体表达",
+      "concept": "话术预告",
+      "scene": "inner",
+      "action": "think",
+      "effect": "thought",
+      "composition": "over-shoulder",
+      "transition": "page-turn",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "pencil",
+        "emotionalState": "anticipation"
+      },
+      "stages": [
+        "手写笔尖停在纸面",
+        "女性角色准备说话",
+        "镜头沿视线落到便签"
+      ],
+      "eventTypes": [
+        "prop",
+        "pose",
+        "camera"
+      ],
+      "note": "利用视线与笔尖引到下一段。"
+    },
+    {
+      "anchor": "今天只要你敢留下一句回来",
+      "claim": "把一句示范表达作为情景演绎的触发点",
+      "concept": "一句亲近表达",
+      "scene": "phone",
+      "action": "phone",
+      "effect": "messages",
+      "composition": "phone-macro",
+      "transition": "prop-match-cut",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "playful"
+      },
+      "stages": [
+        "手机被拿起，输入光标闪动",
+        "示范短句逐字出现",
+        "发送后手机轻轻落回手中"
+      ],
+      "eventTypes": [
+        "prop",
+        "message",
+        "gesture"
+      ],
+      "dialogue": [
+        "回来"
+      ],
+      "note": "台词注明情景演绎，不复制讲解字幕。"
+    },
+    {
+      "anchor": "这份心意会悄悄传到男生心里",
+      "claim": "表达被对方接收，出现想象中的情绪回响",
+      "concept": "情绪回响",
+      "scene": "heart",
+      "action": "look-up",
+      "effect": "heart",
+      "composition": "memory-inset",
+      "transition": "message-to-memory",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone-glow",
+        "emotionalState": "curiosity"
+      },
+      "stages": [
+        "消息光点离开手机",
+        "光点落入男方手边的回忆相框",
+        "男方神情由平静转为得意"
+      ],
+      "eventTypes": [
+        "message",
+        "prop",
+        "expression"
+      ],
+      "note": "用相框表达想象中的心理反馈。"
+    },
+    {
+      "anchor": "没有男人能拒绝一个女人对自己恋爱脑",
+      "claim": "原文强化被偏爱的想象，画面呈现为夸张心理剧",
+      "concept": "被偏爱的想象",
+      "scene": "brainfog",
+      "action": "think",
+      "effect": "thought",
+      "composition": "wide-imaginary",
+      "transition": "memory-expand",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "thought-cloud",
+        "emotionalState": "fantasy"
+      },
+      "stages": [
+        "两人进入手绘想象框",
+        "男方身边出现夸张赞许符号",
+        "想象框边缘露出纸张纹理"
+      ],
+      "eventTypes": [
+        "scene",
+        "expression",
+        "page"
+      ],
+      "note": "视觉语气明显标记为想象，不当作客观结论。"
+    },
+    {
+      "anchor": "对自己魅力的最高认证",
+      "claim": "把回应理解为魅力认证，是话术逻辑中的心理奖励",
+      "concept": "被认可感",
+      "scene": "face",
+      "action": "think",
+      "effect": "energy",
+      "composition": "portrait-with-mirror",
+      "transition": "mirror-wipe",
+      "characters": [
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "man"
+        ],
+        "prop": "small-mirror",
+        "emotionalState": "self-satisfaction"
+      },
+      "stages": [
+        "小镜子映出得意表情",
+        "手写星点围绕镜面出现",
+        "镜子转向，映出夸张感叹号"
+      ],
+      "eventTypes": [
+        "prop",
+        "expression",
+        "annotation"
+      ],
+      "note": "小特写建立男性角色的自我满足。"
+    },
+    {
+      "anchor": "接下来明川给你3句终极恋爱话术",
+      "claim": "进入三句结构，笔记本变成可翻页的三张示范卡",
+      "concept": "三句示范",
+      "scene": "flow",
+      "action": "write",
+      "effect": "arrows",
+      "composition": "top-down-cards",
+      "transition": "page-flip",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "three-index-cards",
+        "emotionalState": "focused"
+      },
+      "stages": [
+        "三张空白卡排开",
+        "第一张被圈亮",
+        "后两张叠在旁边等待"
+      ],
+      "eventTypes": [
+        "prop",
+        "highlight",
+        "stack"
+      ],
+      "note": "用真实分页动作标示结构，不作固定标题页。"
+    },
+    {
+      "anchor": "不用你特意去练习",
+      "claim": "话术被包装成容易上手的日常说法",
+      "concept": "日常口吻",
+      "scene": "cafe",
+      "action": "talk",
+      "effect": "thought",
+      "composition": "cafe-medium",
+      "transition": "card-to-table",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "coffee-cup",
+        "emotionalState": "casual"
+      },
+      "stages": [
+        "咖啡杯落在桌面",
+        "人物自然对视",
+        "对话气泡轻轻弹出"
+      ],
+      "eventTypes": [
+        "prop",
+        "gaze",
+        "dialogue"
+      ],
+      "note": "生活情景承接讲解。"
+    },
+    {
+      "anchor": "这些话只说给男人听",
+      "claim": "强调对象和情景范围",
+      "concept": "对象限定",
+      "scene": "split",
+      "action": "turn",
+      "effect": "arrows",
+      "composition": "two-panel",
+      "transition": "fold-open",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "note-card",
+        "emotionalState": "deliberate"
+      },
+      "stages": [
+        "卡片左侧写‘示范’",
+        "视线从旁白页转向对话页",
+        "右侧人物场景展开"
+      ],
+      "eventTypes": [
+        "prop",
+        "gaze",
+        "scene"
+      ],
+      "note": "分屏区分讲解页与演绎页。"
+    },
+    {
+      "anchor": "你自己千万别走心",
+      "claim": "给出关键限定：表演和真实情绪分开",
+      "concept": "演绎不等于交心",
+      "scene": "shield",
+      "action": "backoff",
+      "effect": "shield",
+      "composition": "portrait-with-boundary",
+      "transition": "paper-mask",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "transparent-page",
+        "emotionalState": "self-possessed"
+      },
+      "stages": [
+        "角色把手放在胸前",
+        "薄纸隔层出现而非硬盾牌",
+        "角色稳住姿势，字迹留在纸外"
+      ],
+      "eventTypes": [
+        "gesture",
+        "layer",
+        "pose"
+      ],
+      "note": "边界通过纸层和姿态表达，避免重复盾牌特效。"
+    },
+    {
+      "anchor": "第一句",
+      "claim": "第一句进入具体示范",
+      "concept": "第一句：亲近",
+      "scene": "phonefeed",
+      "action": "phone",
+      "effect": "messages",
+      "composition": "phone-over-shoulder",
+      "transition": "card-slide",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "warm"
+      },
+      "stages": [
+        "第一张卡滑入",
+        "手机进入前景",
+        "输入框亮起"
+      ],
+      "eventTypes": [
+        "card",
+        "camera",
+        "prop"
+      ],
+      "note": "示范与讲解字幕分离。"
+    },
+    {
+      "anchor": "我发现自己好像有点离不开你了",
+      "claim": "示范亲近与依赖的表达",
+      "concept": "示范：表达依恋",
+      "scene": "chat",
+      "action": "talk",
+      "effect": "thought",
+      "composition": "dialogue-medium",
+      "transition": "message-rise",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "tender"
+      },
+      "stages": [
+        "女性角色先观察对方",
+        "说出示范句，气泡贴近角色",
+        "男性角色微微抬眉"
+      ],
+      "eventTypes": [
+        "gaze",
+        "dialogue",
+        "expression"
+      ],
+      "dialogue": [
+        "我发现自己好像有点离不开你了"
+      ],
+      "note": "这是原文逐字引述的示范台词，作为情景对白。"
+    },
+    {
+      "anchor": "你以后会一直对我这么好吗",
+      "claim": "示范句以问题形式寻求持续回应",
+      "concept": "确认承诺",
+      "scene": "chat",
+      "action": "look-up",
+      "effect": "thought",
+      "composition": "dialogue-closeup",
+      "transition": "bubble-follow",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "hopeful"
+      },
+      "stages": [
+        "镜头靠近女性表情",
+        "第二个气泡出现",
+        "男性角色停顿后露出得意神情"
+      ],
+      "eventTypes": [
+        "camera",
+        "dialogue",
+        "expression"
+      ],
+      "dialogue": [
+        "你以后会一直对我这么好吗？"
+      ],
+      "note": "气泡只承载原文示范内容。"
+    },
+    {
+      "anchor": "他就算嘴角压得住",
+      "claim": "表面克制与内心得意形成反差",
+      "concept": "表面克制 / 内心得意",
+      "scene": "face",
+      "action": "think",
+      "effect": "thought",
+      "composition": "expression-closeup",
+      "transition": "face-match-cut",
+      "characters": [
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "man"
+        ],
+        "prop": "none",
+        "emotionalState": "amused"
+      },
+      "stages": [
+        "嘴角努力保持平直",
+        "眼睛和眉梢泄露得意",
+        "手写括号标注反差"
+      ],
+      "eventTypes": [
+        "expression",
+        "expression",
+        "annotation"
+      ],
+      "note": "表情微动作是此镜头主体。"
+    },
+    {
+      "anchor": "他会觉得这段关系已经稳了",
+      "claim": "男方把关系理解为已稳固",
+      "concept": "关系确定感",
+      "scene": "heart",
+      "action": "approach",
+      "effect": "heart",
+      "composition": "two-shot-with-frame",
+      "transition": "expression-to-object",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "photo-frame",
+        "emotionalState": "overconfident"
+      },
+      "stages": [
+        "两人照片被放进相框",
+        "相框边缘逐渐变厚",
+        "女性角色仍保留自己的姿态"
+      ],
+      "eventTypes": [
+        "prop",
+        "state",
+        "pose"
+      ],
+      "note": "相框表达男方的主观确信，不代表关系事实。"
+    },
+    {
+      "anchor": "我们要的就是让他有这种感觉",
+      "claim": "讲解点明这是希望产生的心理效果",
+      "concept": "制造确定感",
+      "scene": "inner",
+      "action": "think",
+      "effect": "arrows",
+      "composition": "notebook-diagram",
+      "transition": "frame-to-notes",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "pencil-arrow",
+        "emotionalState": "strategic"
+      },
+      "stages": [
+        "箭头从台词指向男方表情",
+        "铅笔画出‘感觉’路径",
+        "箭头停在相框旁"
+      ],
+      "eventTypes": [
+        "annotation",
+        "drawing",
+        "hold"
+      ],
+      "note": "把因果路径画成笔记批注。"
+    },
+    {
+      "anchor": "你别觉得说这句话很卑微",
+      "claim": "回应对示范句的担忧",
+      "concept": "亲近不等于卑微",
+      "scene": "comparison",
+      "action": "turn",
+      "effect": "thought",
+      "composition": "before-after",
+      "transition": "page-fold",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "balance-scale",
+        "emotionalState": "reassuring"
+      },
+      "stages": [
+        "左侧出现低姿态误解",
+        "纸页折开露出另一面",
+        "角色站直，天平恢复平衡"
+      ],
+      "eventTypes": [
+        "misread",
+        "transition",
+        "pose"
+      ],
+      "note": "强调后续行为决定语义。"
+    },
+    {
+      "anchor": "你的行为要反着来",
+      "claim": "台词之后行为与表面表达形成反差",
+      "concept": "说亲近，行动留白",
+      "scene": "split",
+      "action": "backoff",
+      "effect": "arrows",
+      "composition": "action-contrast",
+      "transition": "split-wipe",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "controlled"
+      },
+      "stages": [
+        "左侧亲近气泡留在纸面",
+        "右侧人物将手机轻放下",
+        "两侧动作方向相反"
+      ],
+      "eventTypes": [
+        "carry",
+        "gesture",
+        "motion"
+      ],
+      "note": "以动作反差而非流程图说明。"
+    },
+    {
+      "anchor": "你不要主动去联系他",
+      "claim": "建议暂缓主动发消息",
+      "concept": "停止追发",
+      "scene": "phone",
+      "action": "phone",
+      "effect": "messages",
+      "composition": "hands-phone-closeup",
+      "transition": "hand-cover-wipe",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "restrained"
+      },
+      "stages": [
+        "手指停在发送键上方",
+        "手指缩回，屏幕保持空白",
+        "手机被扣放在桌面"
+      ],
+      "eventTypes": [
+        "gesture",
+        "pause",
+        "prop"
+      ],
+      "note": "连续手部动作推动镜头。"
+    },
+    {
+      "anchor": "如果他说自己有事要忙",
+      "claim": "对方表示忙碌，女性以简短回复结束当下对话",
+      "concept": "简短回应",
+      "scene": "phonefeed",
+      "action": "think",
+      "effect": "messages",
+      "composition": "phone-in-room",
+      "transition": "phone-glint",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "calm"
+      },
+      "stages": [
+        "收到‘我有事要忙’的情景消息",
+        "输入框出现‘好’",
+        "发送后回到房间中景"
+      ],
+      "eventTypes": [
+        "message",
+        "message",
+        "camera"
+      ],
+      "dialogue": [
+        "我有事要忙",
+        "好"
+      ],
+      "note": "短消息来自原文情景，不延伸伪造记录。"
+    },
+    {
+      "anchor": "等他主动过来找你",
+      "claim": "留出空间，等待对方再次主动联系",
+      "concept": "留出回应空间",
+      "scene": "unreplied",
+      "action": "wait",
+      "effect": "energy",
+      "composition": "room-wide",
+      "transition": "phone-pullback",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone-clock",
+        "emotionalState": "patient"
+      },
+      "stages": [
+        "手机放在桌边",
+        "窗光和时钟指针推进",
+        "女性转身继续手边事情"
+      ],
+      "eventTypes": [
+        "prop",
+        "time",
+        "action"
+      ],
+      "note": "等待由时间和人物转向日常表现。"
+    },
+    {
+      "anchor": "忍不住好奇",
+      "claim": "对方开始困惑表达与行为为何不一致",
+      "concept": "反差引发好奇",
+      "scene": "face",
+      "action": "look-down",
+      "effect": "thought",
+      "composition": "man-closeup-with-thought",
+      "transition": "gaze-match-cut",
+      "characters": [
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "man"
+        ],
+        "prop": "thought-cloud",
+        "emotionalState": "curious"
+      },
+      "stages": [
+        "男方看向手机",
+        "疑问气泡逐渐写出",
+        "眉头从放松转向疑惑"
+      ],
+      "eventTypes": [
+        "gaze",
+        "thought",
+        "expression"
+      ],
+      "dialogue": [
+        "她不是说离不开我吗？"
+      ],
+      "note": "内心独白明确是想象对白。"
+    },
+    {
+      "anchor": "他会不断找你确认",
+      "claim": "好奇转为主动确认和试探",
+      "concept": "主动确认",
+      "scene": "phonefeed",
+      "action": "phone",
+      "effect": "messages",
+      "composition": "phone-stack-closeup",
+      "transition": "bubble-stack",
+      "characters": [
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "seeking-reassurance"
+      },
+      "stages": [
+        "第一条询问消息出现",
+        "第二条消息稍后出现",
+        "男方拿起手机等待"
+      ],
+      "eventTypes": [
+        "message",
+        "message",
+        "gesture"
+      ],
+      "dialogue": [
+        "你怎么今天没找我？"
+      ],
+      "note": "示例消息为演绎文本，不冒充真实对话。"
+    },
+    {
+      "anchor": "第二句话",
+      "claim": "进入第二个示范，主题从依恋转为克制",
+      "concept": "第二句：以退为进",
+      "scene": "flow",
+      "action": "turn",
+      "effect": "arrows",
+      "composition": "page-two-card",
+      "transition": "page-flip",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "second-index-card",
+        "emotionalState": "measured"
+      },
+      "stages": [
+        "第二张卡翻到正面",
+        "第一张退入页边",
+        "新卡上的留白区域展开"
+      ],
+      "eventTypes": [
+        "page",
+        "carry",
+        "layout"
+      ],
+      "note": "卡片视觉与前一章相连但布局改变。"
+    },
+    {
+      "anchor": "因为我怕你烦我",
+      "claim": "示范解释自己为何克制联系",
+      "concept": "表达顾虑",
+      "scene": "chat",
+      "action": "talk",
+      "effect": "thought",
+      "composition": "two-shot-side-angle",
+      "transition": "line-draw",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "vulnerable-but-calm"
+      },
+      "stages": [
+        "女性先低头斟酌",
+        "示范台词以短气泡分两段出现",
+        "男方从防备转为倾听"
+      ],
+      "eventTypes": [
+        "pose",
+        "dialogue",
+        "expression"
+      ],
+      "dialogue": [
+        "我怕你烦我，所以忍着不打扰你。"
+      ],
+      "note": "以原文句子演绎，不把旁白塞进气泡。"
+    },
+    {
+      "anchor": "这就是以退为进",
+      "claim": "将前述表达提炼为策略机制",
+      "concept": "以退为进",
+      "scene": "chase",
+      "action": "backoff",
+      "effect": "arrows",
+      "composition": "distance-diagram",
+      "transition": "path-follow",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "drawn-path",
+        "emotionalState": "tension"
+      },
+      "stages": [
+        "女性向后一步",
+        "男方沿同一条路靠近",
+        "手绘路径箭头转向但不闭环"
+      ],
+      "eventTypes": [
+        "movement",
+        "movement",
+        "annotation"
+      ],
+      "note": "人物位移承担隐喻，不重复盾牌或火焰。"
+    },
+    {
+      "anchor": "他听完反而会更主动",
+      "claim": "预期对方主动投入更多",
+      "concept": "回应转主动",
+      "scene": "doorway",
+      "action": "approach",
+      "effect": "arrows",
+      "composition": "doorway-medium",
+      "transition": "path-to-door",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "doorway",
+        "emotionalState": "re-engaging"
+      },
+      "stages": [
+        "门外男方停步",
+        "他主动向前一步",
+        "女性留在门内但抬眼回应"
+      ],
+      "eventTypes": [
+        "pose",
+        "movement",
+        "gaze"
+      ],
+      "note": "用门口距离表现主动靠近。"
+    },
+    {
+      "anchor": "你这么好",
+      "claim": "展示对方安抚和肯定的预期回应",
+      "concept": "安抚回应",
+      "scene": "chat",
+      "action": "look-up",
+      "effect": "heart",
+      "composition": "message-closeup",
+      "transition": "door-to-phone",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "relieved"
+      },
+      "stages": [
+        "男方回应气泡进入",
+        "女性阅读后神情松开",
+        "手机亮度柔和下降"
+      ],
+      "eventTypes": [
+        "message",
+        "expression",
+        "light"
+      ],
+      "dialogue": [
+        "你这么好，我怎么可能不珍惜你？"
+      ],
+      "note": "引用文案的预期回应。"
+    },
+    {
+      "anchor": "你一定要见好就收",
+      "claim": "得到安抚后不要继续追加情绪输出",
+      "concept": "及时收住",
+      "scene": "phone",
+      "action": "reject",
+      "effect": "messages",
+      "composition": "finger-delete-closeup",
+      "transition": "bubble-fade",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "self-regulated"
+      },
+      "stages": [
+        "长输入草稿露出",
+        "多余文字被逐段删除",
+        "只留下简短结束语"
+      ],
+      "eventTypes": [
+        "draft",
+        "delete",
+        "message"
+      ],
+      "dialogue": [
+        "行吧，我相信你。",
+        "早点休息。"
+      ],
+      "note": "删除草稿是对‘不要一顿输出’的道具化表达。",
+      "draftText": "我还想把所有感受都说完，也想再解释一次。"
+    },
+    {
+      "anchor": "留出足够回味的空间",
+      "claim": "让交流停在有余味的位置",
+      "concept": "留白",
+      "scene": "bedroom",
+      "action": "walk",
+      "effect": "thought",
+      "composition": "window-side-wide",
+      "transition": "paper-breath",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone-and-window",
+        "emotionalState": "settled"
+      },
+      "stages": [
+        "角色把手机放到一旁",
+        "走向窗边，环境光缓慢变化",
+        "纸面留白扩大，消息气泡淡出"
+      ],
+      "eventTypes": [
+        "prop",
+        "movement",
+        "light"
+      ],
+      "note": "空间留白承担停顿，不添装饰文字。"
+    },
+    {
+      "anchor": "紧接着是第3句",
+      "claim": "第三句进入新情境，保持相同故事人物",
+      "concept": "第三句：指出冷落",
+      "scene": "street",
+      "action": "walk",
+      "effect": "thought",
+      "composition": "street-long-shot",
+      "transition": "window-to-street",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "uncertain"
+      },
+      "stages": [
+        "窗外街景延展成街道",
+        "两人同向但距离拉开",
+        "手机亮起短暂通知"
+      ],
+      "eventTypes": [
+        "scene",
+        "blocking",
+        "prop"
+      ],
+      "note": "用窗外视线转入新空间。"
+    },
+    {
+      "anchor": "当他开始敷衍你",
+      "claim": "情境转为回复变短、互动降温",
+      "concept": "回应变少",
+      "scene": "unreplied",
+      "action": "look-down",
+      "effect": "energy",
+      "composition": "phone-and-face-split",
+      "transition": "notification-wipe",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "phone",
+        "emotionalState": "disappointed"
+      },
+      "stages": [
+        "一条短回复落在屏幕",
+        "回复气泡逐渐变短",
+        "女性的肩膀轻轻垂下"
+      ],
+      "eventTypes": [
+        "message",
+        "message",
+        "pose"
+      ],
+      "dialogue": [
+        "嗯。"
+      ],
+      "note": "用短回复状态表达敷衍，不制造虚假长对话。"
+    },
+    {
+      "anchor": "你就直接告诉他",
+      "claim": "建议直接指出当前感受",
+      "concept": "直接表达感受",
+      "scene": "argument",
+      "action": "reach",
+      "effect": "arrows",
+      "composition": "face-to-face-medium",
+      "transition": "phone-to-eye-line",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "assertive"
+      },
+      "stages": [
+        "女性抬头直视对方",
+        "手机留在手边而非两人中间",
+        "对话气泡进入两人之间"
+      ],
+      "eventTypes": [
+        "pose",
+        "prop",
+        "dialogue"
+      ],
+      "dialogue": [
+        "你好敷衍我。"
+      ],
+      "note": "明确表达，不用夸张冲突替代台词。"
+    },
+    {
+      "anchor": "不回我消息的时候",
+      "claim": "示范说明希望对方在不回复时给出解释",
+      "concept": "说明期待",
+      "scene": "phonefeed",
+      "action": "phone",
+      "effect": "messages",
+      "composition": "chat-closeup",
+      "transition": "bubble-follow",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "phone",
+        "emotionalState": "playful-boundary"
+      },
+      "stages": [
+        "‘在上班’情景回复出现",
+        "女性指出希望得到解释",
+        "男方补充说明并放松肩膀"
+      ],
+      "eventTypes": [
+        "message",
+        "dialogue",
+        "expression"
+      ],
+      "dialogue": [
+        "我在上班。",
+        "不回我消息的时候，你要跟我解释。"
+      ],
+      "note": "所有手机对话均为情景演绎，按原文台词设计。"
+    },
+    {
+      "anchor": "因为我不懂事",
+      "claim": "将示范中的撒娇语气收在轻松语境",
+      "concept": "撒娇语气",
+      "scene": "cafe",
+      "action": "talk",
+      "effect": "thought",
+      "composition": "table-two-shot",
+      "transition": "phone-lower-third",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "coffee-cup",
+        "emotionalState": "playful"
+      },
+      "stages": [
+        "女性带笑摆手",
+        "男方忍笑回应",
+        "桌面卡片翻面显示边界提醒"
+      ],
+      "eventTypes": [
+        "gesture",
+        "expression",
+        "prop"
+      ],
+      "dialogue": [
+        "因为我不懂事，所以你就算有脾气也拿我没办法。"
+      ],
+      "note": "以原文语气演绎，不把戏谑变成真实贬低。"
+    },
+    {
+      "anchor": "一套小连招用下来",
+      "claim": "三句示范汇总为连续互动组合",
+      "concept": "连续互动",
+      "scene": "flow",
+      "action": "talk",
+      "effect": "arrows",
+      "composition": "three-beat-sequence",
+      "transition": "card-fan",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "three-cards",
+        "emotionalState": "playful"
+      },
+      "stages": [
+        "三张卡依次弹起",
+        "人物互动的三个姿态快速连贯",
+        "卡片回到笔记页边"
+      ],
+      "eventTypes": [
+        "card",
+        "pose",
+        "carry"
+      ],
+      "note": "短促回顾前三句，保持人物和道具连续。"
+    },
+    {
+      "anchor": "有时候你就是要敢于挑战一下他的情绪",
+      "claim": "总结策略含有挑战和情绪波动",
+      "concept": "制造情绪波动",
+      "scene": "argument",
+      "action": "turn",
+      "effect": "energy",
+      "composition": "emotion-arc",
+      "transition": "ink-arc",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "emotion-line",
+        "emotionalState": "heightened"
+      },
+      "stages": [
+        "情绪曲线先上扬",
+        "两人动作出现短暂停顿",
+        "曲线回落到可控范围"
+      ],
+      "eventTypes": [
+        "graphic",
+        "pause",
+        "graphic"
+      ],
+      "note": "使用可控曲线，不将争吵视觉化升级为伤害。"
+    },
+    {
+      "anchor": "最后明川再给你们划一条底线",
+      "claim": "叙事从技巧转向明确边界",
+      "concept": "底线提醒",
+      "scene": "notebook",
+      "action": "write",
+      "effect": "thought",
+      "composition": "full-page-note",
+      "transition": "page-turn",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "notebook",
+        "emotionalState": "serious"
+      },
+      "stages": [
+        "笔尖画出一条底线",
+        "前三张卡被移到页面边缘",
+        "新句子在纸面中央出现"
+      ],
+      "eventTypes": [
+        "drawing",
+        "prop",
+        "writing"
+      ],
+      "note": "结尾改变页面布局，减少固定标题模板。"
+    },
+    {
+      "anchor": "假装恋爱脑不是让你真的放低姿态卑微讨好",
+      "claim": "明确否定真实卑微讨好",
+      "concept": "演绎 ≠ 失去自尊",
+      "scene": "comparison",
+      "action": "stand-up",
+      "effect": "shield",
+      "composition": "full-page-contrast",
+      "transition": "ink-crossout",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "crossed-out-note",
+        "emotionalState": "self-respecting"
+      },
+      "stages": [
+        "低头姿势短暂出现",
+        "原姿态被笔线划掉",
+        "角色站直并看向前方"
+      ],
+      "eventTypes": [
+        "pose",
+        "annotation",
+        "pose"
+      ],
+      "note": "否定句用划除动作明确表达，避免反向误读。"
+    },
+    {
+      "anchor": "用最低的情绪成本制造最大的情绪波动",
+      "claim": "用成本与波动的对照总结文案策略",
+      "concept": "低成本，高波动",
+      "scene": "energy",
+      "action": "think",
+      "effect": "energy",
+      "composition": "scale-closeup",
+      "transition": "page-zoom-in",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "two-pan-scale",
+        "emotionalState": "measured"
+      },
+      "stages": [
+        "小筹码放上天平一端",
+        "另一端曲线产生明显摆动",
+        "天平回稳并保留刻度"
+      ],
+      "eventTypes": [
+        "prop",
+        "motion",
+        "settle"
+      ],
+      "note": "使用具体天平而不是重复浮动图标。"
+    },
+    {
+      "anchor": "你给他的是恋爱感",
+      "claim": "区分提供恋爱氛围与交出主动权",
+      "concept": "恋爱感，不交主动权",
+      "scene": "repair",
+      "action": "reach",
+      "effect": "healing-heart",
+      "composition": "two-shot-with-space",
+      "transition": "line-connect",
+      "characters": [
+        "woman",
+        "man"
+      ],
+      "carry": {
+        "characters": [
+          "woman",
+          "man"
+        ],
+        "prop": "two-ended-thread",
+        "emotionalState": "balanced"
+      },
+      "stages": [
+        "两人之间出现松弛连接线",
+        "女性保留手中线头",
+        "连接存在但不束缚人物"
+      ],
+      "eventTypes": [
+        "connection",
+        "gesture",
+        "settle"
+      ],
+      "note": "关系连接与个人自主同时可见。"
+    },
+    {
+      "anchor": "明白了吗",
+      "claim": "以直接提问收束，人物回到观众视线",
+      "concept": "把主动权留在自己手里",
+      "scene": "face",
+      "action": "look-up",
+      "effect": "thought",
+      "composition": "portrait-closeup",
+      "transition": "page-settle",
+      "characters": [
+        "woman"
+      ],
+      "carry": {
+        "characters": [
+          "woman"
+        ],
+        "prop": "closed-notebook",
+        "emotionalState": "clear"
+      },
+      "stages": [
+        "女性角色合上笔记本",
+        "抬眼看向观众",
+        "纸页上的最终批注停留一拍"
+      ],
+      "eventTypes": [
+        "prop",
+        "gaze",
+        "hold"
+      ],
+      "note": "首尾角色呼应，以人物视线完成收束。"
+    }
+  ]
+}

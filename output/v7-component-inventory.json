@@ -1,0 +1,34 @@
+{
+  "version": "V7",
+  "visualTheme": "V6 warm paper/journal palette retained; brand mark changed to 长川",
+  "reusedComponents": [
+    {
+      "name": "CharacterV4",
+      "path": "src/CharacterV4.tsx",
+      "function": "reused articulated warm-style characters, poses and facial motion"
+    },
+    {
+      "name": "Effects / Heart",
+      "path": "src/V3Effects.tsx",
+      "function": "reused selected relationship and emotion effects; repeated generic bubbles/rings removed from V7"
+    },
+    {
+      "name": "Remotion/Root",
+      "path": "src/RootV7.tsx",
+      "function": "fresh audio, subtitle sync, V7 storyboard timeline, 1080x1920 at 30fps"
+    },
+    {
+      "name": "SceneV7",
+      "path": "src/SceneV7.tsx",
+      "function": "semantic event stages, character cast, scene composition, readable scenario dialogue and event-driven phone status/draft states"
+    },
+    {
+      "name": "Director V7",
+      "path": "scripts/director-v7.py",
+      "function": "validates input hashes and ordered semantic anchors, maps beats to fresh Whisper character times, emits board and frequency report"
+    }
+  ],
+  "inputPrivacy": "V7 source code and finished video are deliverables. Raw audio and script are not included in the V7 commit; `prepare:v7` uses locally supplied audio.mp3 and script.txt.",
+  "newExternalAssetsDownloaded": 0,
+  "sourceAndLicense": "No new external asset was downloaded; only existing project character/effect components were reused."
+}

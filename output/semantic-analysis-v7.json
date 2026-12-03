@@ -1,0 +1,32 @@
+{
+  "theme": "以‘恋爱感’与保留主动权之间的张力为主线，拆解三组话术及其后续行为",
+  "narrativeArc": [
+    "夸张钩子与立场设定",
+    "提出三句示范",
+    "第一句：表达依恋后用行动留白",
+    "第二句：说明克制并见好就收",
+    "第三句：指出敷衍并设定回应方式",
+    "底线：戏剧表达不等于真实卑微或交出主动权"
+  ],
+  "roles": {
+    "narrator": "明川，画外讲解者",
+    "woman": "演示话术的女性角色；保留自我判断，不作为旁白替身",
+    "man": "情景演绎中的交往对象"
+  },
+  "semanticPolicy": "概念词提炼机制；字幕只承载配音。只有原文明确引用的示范台词才进入人物气泡，并标记为情景演绎。",
+  "negationAndContrast": [
+    "‘假装’是演绎框架，不把建议画成真实依附",
+    "表达亲近与行动留白形成反差",
+    "第三句的要求与最后‘不交出主动权’共同形成边界",
+    "结尾明确否定真实卑微讨好"
+  ],
+  "ethicalFraming": "本视频按原文作关系话术演示，示范消息是情景对白，不伪装成真实聊天记录。",
+  "fullTextReadBeforeDirection": true,
+  "inputHashes": {
+    "audio.mp3": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+    "script.txt": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2"
+  },
+  "audioDuration": 155.376327,
+  "beatCount": 43,
+  "captionTimingUsedOnlyForSync": true
+}
