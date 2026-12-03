@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill,Audio,Composition,Sequence,staticFile,useCurrentFrame} from 'remotion';
 import {SceneV7} from './SceneV7';
 import {V6Shot} from './V6Types';
-import data from './storyboard-v7.json';
+import data from '../production/current/storyboard.json';
 import subs from './subtitles-v4.json';
 import meta from './video-v4.json';
 const shots=data as V6Shot[];

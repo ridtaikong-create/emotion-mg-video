@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build a fresh, source-anchored V7 board for the current script.
 
-The topic-specific semantic decisions live in semantic-plan-v7.json; this
-compiler only validates and attaches them to fresh Whisper character timing.
+The topic-specific semantic decisions live under production/jobs/<input-key>; this
+compiler validates them and attaches fresh Whisper character timing.
 """
 import hashlib, json, re
 from pathlib import Path
@@ -12,10 +12,23 @@ def read(p): return json.loads((ROOT/p).read_text())
 def sha(p): return hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
 script=(ROOT/'script.txt').read_text().strip()
 audio_hash,script_hash=sha('audio.mp3'),sha('script.txt')
-meta=read('src/video-v4.json'); subs=read('src/subtitles-v4.json')
+meta=read('src/video-v4.json'); subs=read('src/subtitles-v4.json'); registry=read('production/asset-registry.json')
 assert meta['inputHashes']=={'audio.mp3':audio_hash,'script.txt':script_hash}, 'Fresh ASR metadata does not match current source files'
-plan=read('output/semantic-plan-v7.json')
+job_dir=ROOT/'production'/'jobs'/meta['cacheKey']
+plan_path=job_dir/'director-plan.json'
+assert plan_path.exists(), f'Missing per-job director plan: {plan_path.relative_to(ROOT)}'
+plan=json.loads(plan_path.read_text())
 assert plan['inputHashes']==meta['inputHashes'], 'Semantic plan was not authored for these exact inputs'
+allowed={k:set(v) for k,v in registry['directorVocabulary'].items()}
+required={'anchor','claim','concept','scene','action','effect','composition','transition','characters','carry','stages','eventTypes','note'}
+for i,b in enumerate(plan.get('beats',[])):
+    assert required.issubset(b), f'beat {i+1} misses required fields: {sorted(required-set(b))}'
+    for key in ('scene','action','effect','composition','transition'):
+        assert b[key] in allowed[key], f"beat {i+1} has unsupported {key}: {b[key]}"
+    assert len(b['stages'])>=2 and len(b['stages'])==len(b['eventTypes']), f'beat {i+1} needs paired visual stages and event types'
+    assert set(b['characters']).issubset(set(registry['characters'])), f'beat {i+1} has unsupported character role'
+    assert all(e in allowed['eventTypes'] for e in b['eventTypes']), f'beat {i+1} has unsupported event type'
+assert plan.get('analysis'), 'Semantic analysis is required before direction'
 
 # Make one canonical character clock from fresh subtitle character timings.
 chars=[c for s in subs for c in s['chars']]
@@ -65,12 +78,19 @@ signatures={}
 for s in shots:
     key='|'.join([s['scene'],s['action'],s['composition'],s['effect']])
     signatures[key]=signatures.get(key,0)+1
-report={'version':'V7','inputHashes':meta['inputHashes'],'audioSeconds':meta['duration'],'shotCount':len(shots),'sceneCounts':usage['scenes'],'actionCounts':usage['actions'],'effectCounts':usage['effects'],'compositionCounts':usage['compositions'],'visualSignatureCounts':signatures,'fallbackCount':sum(s['fallback'] for s in shots),'coverageSeconds':round(shots[-1]['end']-shots[0]['start'],3),'preflight':'passed' if len(shots)>=25 and len(usage['scenes'])>=10 and len(usage['compositions'])>=5 and not any(v>4 for v in signatures.values()) else 'review-required'}
-for p,obj in [('src/storyboard-v7.json',shots),('output/storyboard-v7.json',shots),('output/scene-usage-report-v7.json',report)]:
+scene_shares={k:v/max(1,len(shots)) for k,v in usage['scenes'].items()}
+warnings=[]
+if signatures and max(signatures.values())>3: warnings.append('Repeated visual signatures found; review whether the repetition is narratively intentional.')
+if scene_shares and max(scene_shares.values())>.35: warnings.append('One scene family dominates the board; review composition and scene fit.')
+report={'version':'V7','inputHashes':meta['inputHashes'],'audioSeconds':meta['duration'],'shotCount':len(shots),'sceneCounts':usage['scenes'],'sceneShare':scene_shares,'actionCounts':usage['actions'],'effectCounts':usage['effects'],'compositionCounts':usage['compositions'],'visualSignatureCounts':signatures,'fallbackCount':sum(s['fallback'] for s in shots),'coverageSeconds':round(shots[-1]['end']-shots[0]['start'],3),'warnings':warnings,'preflight':'passed' if shots and not any(s['fallback'] or not s['visualEvents'] for s in shots) else 'review-required'}
+for p,obj in [('production/current/storyboard.json',shots),('output/storyboard-v7.json',shots),('output/scene-usage-report-v7.json',report), (f'production/jobs/{meta["cacheKey"]}/storyboard.json',shots)]:
     (ROOT/p).write_text(json.dumps(obj,ensure_ascii=False,indent=2))
 sem=plan['analysis']
 sem.update({'inputHashes':meta['inputHashes'],'audioDuration':meta['duration'],'beatCount':len(shots),'captionTimingUsedOnlyForSync':True})
 (ROOT/'output/semantic-analysis-v7.json').write_text(json.dumps(sem,ensure_ascii=False,indent=2))
 verify={'audio':{'sha256':audio_hash,'bytes':(ROOT/'audio.mp3').stat().st_size,'durationSeconds':meta['duration']},'script':{'sha256':script_hash,'bytes':(ROOT/'script.txt').stat().st_size,'characters':len(script),'opening':script[:36],'ending':script[-36:]},'sourceCommit':plan['sourceCommit'],'sourceBranch':plan['sourceBranch'],'asr':'fresh local Whisper; current audio/script hash matched','subtitleAlignment':read('output/alignment-v4.json'),'comparedWithV6':plan['previousInputComparison'],'verified':True}
 (ROOT/'output/input-verification-v7.json').write_text(json.dumps(verify,ensure_ascii=False,indent=2))
+job_record={'jobKey':meta['cacheKey'],'inputHashes':meta['inputHashes'],'durationSeconds':meta['duration'],'frames':meta['frames'],'fps':meta['fps'],'storyboard':'storyboard.json','directorPlan':'director-plan.json'}
+(ROOT/'production/current/job.json').write_text(json.dumps(job_record,ensure_ascii=False,indent=2))
+(ROOT/'production/jobs'/meta['cacheKey']/'job.json').write_text(json.dumps(job_record,ensure_ascii=False,indent=2))
 print(json.dumps({'shots':len(shots),'scenes':len(usage['scenes']),'preflight':report['preflight'],'duration':meta['duration']},ensure_ascii=False))

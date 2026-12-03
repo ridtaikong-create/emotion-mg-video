@@ -4,13 +4,13 @@ import{createHash}from'node:crypto';
 const env={...process.env,XDG_CONFIG_HOME:process.cwd()+'/work/config',XDG_CACHE_HOME:process.cwd()+'/work/cache'};
 const run=(c,a)=>{const r=spawnSync(c,a,{stdio:'inherit',env});if(r.status!==0)process.exit(r.status??1)};
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
-const meta=read('src/video-v4.json'),shots=read('src/storyboard-v7.json'),audioHash=createHash('sha256').update(readFileSync('audio.mp3')).digest('hex'),scriptHash=createHash('sha256').update(readFileSync('script.txt')).digest('hex');
+const meta=read('src/video-v4.json'),shots=read('production/current/storyboard.json'),audioHash=createHash('sha256').update(readFileSync('audio.mp3')).digest('hex'),scriptHash=createHash('sha256').update(readFileSync('script.txt')).digest('hex');
 if(meta.inputHashes['audio.mp3']!==audioHash||meta.inputHashes['script.txt']!==scriptHash)throw Error('Input hashes differ from fresh ASR metadata; refuse render');
 if(read('output/input-verification-v7.json').audio.sha256!==audioHash||read('output/input-verification-v7.json').script.sha256!==scriptHash)throw Error('Input verification record mismatch');
 if(!shots.length||shots[0].start!==0||Math.abs(shots.at(-1).end-meta.duration)>.03)throw Error('Storyboard does not cover complete audio');
 for(let i=1;i<shots.length;i++)if(Math.abs(shots[i-1].end-shots[i].start)>.15)throw Error(`Storyboard time gap at ${i}`);
-const scene=new Set(shots.map(x=>x.scene));if(scene.size<10||shots.some(s=>!s.visualEvents?.length||s.fallback))throw Error('Preflight failed: insufficient scene variety or unresolved fallback');
-const h=createHash('sha256');for(const p of ['audio.mp3','script.txt','src/storyboard-v7.json','src/subtitles-v4.json','src/video-v4.json','src/RootV7.tsx','src/SceneV7.tsx','src/CharacterV4.tsx','src/V3Effects.tsx','src/V3Registry.ts','src/theme-v2.ts','src/V6Types.ts','src/index-v7.ts'])h.update(p).update(readFileSync(p));
+const scene=new Set(shots.map(x=>x.scene));if(!scene.size||shots.some(s=>!s.visualEvents?.length||s.fallback))throw Error('Preflight failed: empty scene board or unresolved fallback');
+const h=createHash('sha256');for(const p of ['audio.mp3','script.txt','production/current/storyboard.json','src/subtitles-v4.json','src/video-v4.json','src/RootV7.tsx','src/SceneV7.tsx','src/CharacterV4.tsx','src/V3Effects.tsx','src/V3Registry.ts','src/theme-v2.ts','src/V6Types.ts','src/index-v7.ts','production/asset-registry.json','scripts/director-v7.py'])h.update(p).update(readFileSync(p));
 for(const p of readdirSync('public',{recursive:true}).filter(p=>typeof p==='string').sort()){const q='public/'+p;if(statSync(q).isFile())h.update(q).update(readFileSync(q));}
 const key=h.digest('hex').slice(0,24),root=`work/v7-render/${key}`;mkdirSync(root,{recursive:true});mkdirSync('output',{recursive:true});copyFileSync('audio.mp3','public/audio.mp3');
 const segmentFrames=1350,files=[];

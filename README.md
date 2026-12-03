@@ -1,15 +1,15 @@
-# V7：语义导演与道具状态演绎
+# V7 稳定视频生产系统
 
-V7针对当前 `audio.mp3` / `script.txt` 重新生成分镜，保留V6暖色手账画风。43个语义镜头由文案锚点驱动，涵盖21种场景类型、14种动作和7种特效；手机示范对话与状态（草稿、删除、发送）由导演数据控制。
+当前稳定版本标签：`v7.0.0`。日常生产入口为 `npm run produce:v7`：对当前输入做哈希验证、按需本地 Whisper 对齐、编译本条 job 的导演分镜、检查、完整分段渲染、合并和验收。
+
+开始前先根据完整文案，按 [`production/GPT6-LUNA.md`](production/GPT6-LUNA.md) 为该输入哈希创建 `production/jobs/<jobKey>/director-plan.json`；通用角色、场景与动画组件位于 `src/`，资产与语义枚举见 `production/asset-registry.json`。详细操作和回退方式见 [`PRODUCTION.md`](PRODUCTION.md)。
 
 ```bash
-npm run prepare:v7
-npm run typecheck
-npm run render:v7
-npm run verify:v7
+npm run inspect-input:v7
+npm run produce:v7
 ```
 
-输出包括 `output/emotion-v7-full.mp4`、分镜、语义分析、输入校验、场景使用统计、质量报告和均匀抽帧。原始音频和文案不纳入V7交付提交；运行流程需在本地提供根目录 `audio.mp3` 与 `script.txt`。本轮未下载新素材，沿用已有角色和效果组件。
+日常生产只替换根目录 `audio.mp3` 和 `script.txt`，不提交原始输入。生产产物写入 `output/`；逐 job 的导演数据与分镜保存在 `production/jobs/<jobKey>/`。V1–V6 说明保留作历史记录，不用于日常生产。
 
 ---
 
