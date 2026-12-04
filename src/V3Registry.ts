@@ -1,0 +1,3 @@
+/** Dispatch IDs are the actual SceneV3 branches, not names mapped to a generic room. */
+export const V3_SCENES=['heart','bedroom','guide','phonefeed','notebook','doorway','brainfog','definition','identity','comparison','filter','inner','flow','cafe','leave','traits','face','energy','argument','shield','split','night','rest','street','repair','work','childhood','cycle','goal','chat','unreplied','waiting','chase'] as const;
+export const V3_ACTIONS=['reach','cry','explain','write','phone','turn','approach','think','reject','talk','walk','look-up','argue','backoff','look-down','sit-down','stand-up','hug'] as const;

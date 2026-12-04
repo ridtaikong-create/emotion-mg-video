@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "duration": "286.733333",
+    "nb_frames": "8602"
+  },
+  "audioDuration": "286.720000",
+  "audioWaveformWindows": [
+    {
+      "at": 1,
+      "correlation": 0.9993495345115662,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 140,
+      "correlation": 0.9994308352470398,
+      "offsetSamples8k": 0
+    },
+    {
+      "at": 280,
+      "correlation": 0.9997369050979614,
+      "offsetSamples8k": 0
+    }
+  ],
+  "uniformFrameCount": 24,
+  "uniformSampleSceneCounts": {
+    "bedroom": 1,
+    "phonefeed": 2,
+    "doorway": 1,
+    "definition": 1,
+    "comparison": 2,
+    "flow": 1,
+    "leave": 1,
+    "face": 2,
+    "shield": 2,
+    "unreplied": 1,
+    "inner": 1,
+    "street": 1,
+    "work": 1,
+    "split": 2,
+    "heart": 1,
+    "repair": 1,
+    "guide": 1,
+    "cafe": 1,
+    "identity": 1
+  },
+  "distinctSampleSceneIDs": 19,
+  "bytes": 26434312,
+  "sha256": "ed110cba42eacc2c2c9f1d209be27cedeff80f6ce966ef0b9735f06597e4ed2d",
+  "subtitleTimingUnchangedFromV2": true,
+  "manualListeningVerified": false
+}

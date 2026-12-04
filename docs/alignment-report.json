@@ -1,0 +1,9 @@
+{
+  "method": "local faster-whisper base int8 word timestamps + canonical-script SequenceMatcher",
+  "recognizedChars": 259,
+  "exactMatchedChars": 245,
+  "interpolatedChars": 16,
+  "lastRecognizedTime": 41.42,
+  "manualListeningVerified": false,
+  "note": "Character boundaries inside a multi-character Whisper word are interpolated. ASR word timestamps are estimates, not phoneme forced alignment."
+}

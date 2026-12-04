@@ -1,0 +1,4 @@
+import{bundle}from'@remotion/bundler';import{openBrowser,getCompositions,renderStill}from'@remotion/renderer';import{mkdirSync,readFileSync}from'node:fs';
+process.env.XDG_CONFIG_HOME=process.cwd()+'/work/config';process.env.XDG_CACHE_HOME=process.cwd()+'/work/cache';mkdirSync('work/v3-preview',{recursive:true});
+const serveUrl=await bundle({entryPoint:'src/index-v3.ts'}),browser=await openBrowser('chrome',{browserExecutable:'/usr/bin/chromium'});try{const composition=(await getCompositions(serveUrl,{puppeteerInstance:browser}))[0],shots=JSON.parse(readFileSync('src/storyboard-v3.json'));
+const used=new Set();for(let i=0;i<shots.length;i++){let s=shots[i];if(used.has(s.scene))continue;used.add(s.scene);await renderStill({serveUrl,composition,frame:Math.round((s.start+s.end)/2*30),output:`work/v3-preview/${String(i).padStart(2,'0')}-${s.scene}.png`,puppeteerInstance:browser});console.log(s.scene)}}finally{await browser.close({silent:true})}

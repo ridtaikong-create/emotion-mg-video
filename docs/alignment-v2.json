@@ -1,0 +1,66 @@
+{
+  "canonicalCharacters": 1632,
+  "coveredCharacters": 1632,
+  "timingSources": {
+    "replacement interval": 91,
+    "matched": 1511,
+    "interpolated deletion": 30
+  },
+  "tail": {
+    "start": 285.22,
+    "end": 286.46,
+    "text": "很愿意为你答疑解惑",
+    "chars": [
+      {
+        "text": "很",
+        "start": 285.22,
+        "end": 285.36
+      },
+      {
+        "text": "愿",
+        "start": 285.36,
+        "end": 285.5
+      },
+      {
+        "text": "意",
+        "start": 285.5,
+        "end": 285.64
+      },
+      {
+        "text": "为",
+        "start": 285.64,
+        "end": 285.74
+      },
+      {
+        "text": "你",
+        "start": 285.74,
+        "end": 285.92
+      },
+      {
+        "text": "答",
+        "start": 285.92,
+        "end": 286.06
+      },
+      {
+        "text": "疑",
+        "start": 286.06,
+        "end": 286.193
+      },
+      {
+        "text": "解",
+        "start": 286.193,
+        "end": 286.327
+      },
+      {
+        "text": "惑",
+        "start": 286.327,
+        "end": 286.46
+      }
+    ]
+  },
+  "method": "Local Whisper word timestamps, canonical replacement-interval mapping; missing ASR characters interpolated. Not phoneme forced alignment or manual listening certification.",
+  "inputSHA256": {
+    "audio.mp3": "35d6f83bf0d5ec2f9a1960712042abb7f5c2a4aeb9a02e39f35e76ffd0e1c08e",
+    "script.txt": "b89a557f69ecba042b2d51ecb1c9c7d25f249ec31444ad8a74f173545c29a808"
+  }
+}

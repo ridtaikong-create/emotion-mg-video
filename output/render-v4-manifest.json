@@ -1,0 +1,21 @@
+{
+  "key": "f710aa5528829637",
+  "root": "work/v4-render/f710aa5528829637",
+  "segments": [
+    "work/v4-render/f710aa5528829637/0.mp4",
+    "work/v4-render/f710aa5528829637/1350.mp4",
+    "work/v4-render/f710aa5528829637/2700.mp4",
+    "work/v4-render/f710aa5528829637/4050.mp4",
+    "work/v4-render/f710aa5528829637/5400.mp4",
+    "work/v4-render/f710aa5528829637/6750.mp4",
+    "work/v4-render/f710aa5528829637/8100.mp4"
+  ],
+  "duration": 270.863673,
+  "frames": 8126,
+  "fps": 30,
+  "inputHashes": {
+    "audio.mp3": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "script.txt": "79bf8016b514c7efe6737e6c8cd7cc3fb2a39b082b1689a251b0b67e7a1860d5"
+  },
+  "cacheKey": "c0f6699b4fd3ddb2"
+}
