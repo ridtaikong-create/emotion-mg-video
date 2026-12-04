@@ -5,7 +5,10 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "render:v8-test": "node node_modules/@remotion/cli/remotion-cli.js render src/index-v8-test.ts V8RendererTest output/v8-renderer-test.mp4 --browser-executable=/usr/bin/chromium --concurrency=2 --crf=18",
-    "verify:v8": "python scripts/verify-v8-renderer.py"
+    "verify:v8": "python scripts/verify-v8-renderer.py",
+    "prepare:v8": "work/venv/bin/python scripts/prepare-v8-audio.py && python scripts/build-v8-story.py",
+    "prepare:v8-story": "python scripts/build-v8-story.py",
+    "render:v8": "node scripts/render-v8.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.384",

@@ -12,15 +12,13 @@ V8 is an opt-in renderer on `codex/emotion-v8-scenegraph-engine`. The `v7.0.0` t
 
 ## Implemented capabilities and limits
 
-Implemented assets include warm paper/room, sofa, chair, table, door, the existing woman/man cutout rigs, readable phone conversations, notes/photos, energy bars, basic shapes, and text. Implemented timeline events include object tween, actor pose/motion/expression/gaze, attach/detach, message/message state, object data/status, and camera tween.
+Implemented assets include warm paper, scene-specific living room/bedroom/study/cafe/desk/kitchen/entry/outdoor backgrounds, sofa, chair, table, door, bed, bookshelf, bench, suitcase, backpack, folder/calendar/photo/note, readable phone conversations, energy bars, basic shapes, and text. Implemented timeline events include object tween, actor pose/motion/expression/gaze, attach/detach for registered anchors, message/message state, object data/status, and camera tween.
 
-The current character source remains a 2D cutout rig. It supports the authored walk, reach, sit/stand, turn, gaze, phone, wait, and expression motions; it does not provide true 3D, rear views, side-profile character drawings, or perspective rotation. Those requests must be rejected until compatible art is registered. Camera crop is not described as a perspective-angle change.
+Two actor families are registered. The original `character.man.v4` and `character.woman.v4` use the older cutout components and their fixture hand anchors. The current V8 story uses `character.man.v8` and `character.woman.v8`, generated in the new warm anime illustration style from the user's supplied character reference. Each new actor has eight transparent authored illustrations: neutral, seated-thinking, thinking, surprised, sad, arms-crossed, turning, and gesture. V8 maps semantic poses to those images and animates world position/camera events. It is not a skeletal rig: limbs do not articulate between pose sheets, no dedicated hug image exists, and the V8 actors do not register hand anchors. The graph validator rejects `hug` for the V8 actors and rejects unsupported profile/back views. Camera crop is not described as a perspective-angle change.
 
-### Accepted character art direction
+### Current character art direction
 
-The user has set a new character reference for future work: warm hand-painted romance illustration, more natural young-adult proportions, detailed expressive faces and textured clothing; male wardrobe in olive/cream/slate and female wardrobe in terracotta/cream/slate. The notebook paper, warm muted palette, captions, and overall psychology-notebook identity remain. Do not copy the reference sheet's layout or treat it as a fixed shot template.
-
-This art direction is not yet integrated into the V8 renderer. The V8 fixture still renders the legacy V4 cutout rig. Simply inserting a high-detail static character sheet would break limb animation, hand anchors, furniture contact, and phone attachment; an atlas/rig must expose compatible per-pose anchors and be visually verified before becoming a registered actor asset. Therefore V8's current passing render is evidence for object-level execution only, not approval of the new character look.
+The user requested young adult proportions, expressive faces and textured clothing: male in a dark navy overshirt, cream shirt and tan trousers; female in a cream sweater and long brown skirt. Preserve the warm psychology notebook style, but do not copy the character sheet layout. Attribution and origin are recorded in `public/assets/v8/characters/ARTWORK.md`.
 
 ## Director-to-renderer capability map
 

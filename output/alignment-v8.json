@@ -1,0 +1,65 @@
+{
+  "duration": 364.120816,
+  "frames": 10924,
+  "fps": 30,
+  "inputHashes": {
+    "audio.mp3": "9fcc9c7a91de800f551282477a0cadf4d35bf8a6bb879179ccfa85e43fa76a86",
+    "script.txt": "8b598ec3204b4fc68ed9b502a8b006c77a4c8184d2d50129c72d37427dd6a4db"
+  },
+  "cacheKey": "603074033638a90f",
+  "characters": 1968,
+  "timingSources": {
+    "exact": 1840,
+    "replacement": 115,
+    "omission": 13
+  },
+  "lastCaption": {
+    "text": "而是看你怎么决定",
+    "start": 362.48,
+    "end": 363.88,
+    "chars": [
+      {
+        "text": "而",
+        "start": 362.48,
+        "end": 362.8
+      },
+      {
+        "text": "是",
+        "start": 362.8,
+        "end": 363.0
+      },
+      {
+        "text": "看",
+        "start": 363.0,
+        "end": 363.26
+      },
+      {
+        "text": "你",
+        "start": 363.26,
+        "end": 363.38
+      },
+      {
+        "text": "怎",
+        "start": 363.38,
+        "end": 363.46
+      },
+      {
+        "text": "么",
+        "start": 363.46,
+        "end": 363.54
+      },
+      {
+        "text": "决",
+        "start": 363.54,
+        "end": 363.7
+      },
+      {
+        "text": "定",
+        "start": 363.7,
+        "end": 363.88
+      }
+    ]
+  },
+  "method": "fresh local Whisper word timing + canonical replacement intervals; omissions interpolated",
+  "manualListeningVerified": false
+}

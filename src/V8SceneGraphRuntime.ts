@@ -26,6 +26,7 @@ export function validateV8SceneGraph(graph: V8SceneGraph): string[] {
     if (n.transform.opacity < 0 || n.transform.opacity > 1) errors.push(`${n.id}: opacity must be between 0 and 1`);
     if (n.facing === 'profile' || n.facing === 'back') errors.push(`${n.id}: ${n.facing} view has no registered character artwork; use front/mirrored-front or register a compatible asset`);
     if (n.kind === 'actor' && n.pose && !poses.includes(n.pose)) errors.push(`${n.id}: unsupported pose ${n.pose}`);
+    if (n.kind === 'actor' && n.assetId.endsWith('.v8') && n.pose === 'hug') errors.push(`${n.id}: V8 pose atlas has no authored hug artwork; register a compatible pose asset before using hug`);
     if (n.kind === 'actor' && n.expression && !expressions.includes(n.expression)) errors.push(`${n.id}: unsupported expression ${n.expression}`);
     if (n.gazeAt && !nodes.has(n.gazeAt)) errors.push(`${n.id}: gaze target ${n.gazeAt} does not exist`);
     if (n.parentId && !nodes.has(n.parentId)) errors.push(`${n.id}: missing parent ${n.parentId}`);
