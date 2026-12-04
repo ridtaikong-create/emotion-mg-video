@@ -1,0 +1,3019 @@
+[
+  {
+    "id": "shot-01",
+    "start": 0.0,
+    "end": 6.833,
+    "anchor": "妻子搬出去，铁心要离",
+    "semanticClaim": "离开已成现实",
+    "scene": "entry",
+    "layout": "doorway",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        110
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        590
+      ]
+    },
+    "props": [
+      [
+        "furniture.door",
+        "furniture",
+        [
+          770,
+          310,
+          250,
+          990
+        ],
+        {}
+      ],
+      [
+        "prop.suitcase",
+        "furniture",
+        [
+          590,
+          1280,
+          220,
+          260
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-01",
+      "shot-01-object-1",
+      "shot-01-object-2",
+      "man",
+      "woman",
+      "shot-01-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-02",
+    "start": 6.833,
+    "end": 10.667,
+    "anchor": "看起来十分坚决",
+    "semanticClaim": "决绝的表象",
+    "scene": "entry",
+    "layout": "faceoff",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        100
+      ],
+      "woman": [
+        "arms-crossed",
+        "angry",
+        640
+      ]
+    },
+    "props": [
+      [
+        "furniture.door",
+        "furniture",
+        [
+          785,
+          300,
+          240,
+          970
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          230,
+          720,
+          300,
+          170
+        ],
+        {
+          "text": "十头牛也拉不回？",
+          "fontSize": 22
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-02",
+      "shot-02-object-1",
+      "shot-02-object-2",
+      "man",
+      "woman",
+      "shot-02-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-03",
+    "start": 10.667,
+    "end": 21.433,
+    "anchor": "越是坚决绝情的女人",
+    "semanticClaim": "强硬背后的软肋",
+    "scene": "bedroom",
+    "layout": "solitude",
+    "camera": "close-woman",
+    "roles": {
+      "woman": [
+        "thinking",
+        "anxious",
+        370
+      ]
+    },
+    "props": [
+      [
+        "furniture.bed",
+        "furniture",
+        [
+          110,
+          1200,
+          760,
+          400
+        ],
+        {}
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          720,
+          540,
+          190,
+          250
+        ],
+        {
+          "text": "旧日合影",
+          "fontSize": 21
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-03",
+      "shot-03-object-1",
+      "shot-03-object-2",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-04",
+    "start": 21.433,
+    "end": 28.433,
+    "anchor": "一旦女人把很久之前的旧事全都翻出来",
+    "semanticClaim": "旧事再次浮现",
+    "scene": "memory",
+    "layout": "memory",
+    "camera": "detail",
+    "roles": {
+      "woman": [
+        "sad",
+        "sad",
+        560
+      ]
+    },
+    "props": [
+      [
+        "prop.photo",
+        "card",
+        [
+          290,
+          570,
+          470,
+          520
+        ],
+        {
+          "text": "共同生活的回忆",
+          "fontSize": 24
+        }
+      ],
+      [
+        "text.label",
+        "text",
+        [
+          120,
+          320,
+          800,
+          100
+        ],
+        {
+          "text": "争执并非始于今天",
+          "fontSize": 38
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-04",
+      "shot-04-object-1",
+      "shot-04-object-2",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-05",
+    "start": 28.433,
+    "end": 32.533,
+    "anchor": "对出现这个信号",
+    "semanticClaim": "从信号进入判断",
+    "scene": "study",
+    "layout": "desk",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        130
+      ]
+    },
+    "props": [
+      [
+        "furniture.bookshelf",
+        "furniture",
+        [
+          745,
+          470,
+          240,
+          650
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          475,
+          1050,
+          430,
+          230
+        ],
+        {
+          "text": "关系信号 · 3个真相",
+          "fontSize": 27
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-05",
+      "shot-05-object-1",
+      "shot-05-object-2",
+      "man",
+      "shot-05-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-06",
+    "start": 32.533,
+    "end": 36.367,
+    "anchor": "第一个真相",
+    "semanticClaim": "防御预案早已形成",
+    "scene": "study",
+    "layout": "plan",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        130
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        620
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          350,
+          1200,
+          380,
+          260
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          395,
+          910,
+          320,
+          210
+        ],
+        {
+          "text": "离婚？财产？谁来劝？",
+          "fontSize": 23
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-06",
+      "shot-06-object-1",
+      "shot-06-object-2",
+      "man",
+      "woman",
+      "shot-06-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-07",
+    "start": 36.367,
+    "end": 43.233,
+    "anchor": "你要不要离婚，财产怎么分",
+    "semanticClaim": "预演你的每种反应",
+    "scene": "study",
+    "layout": "documents",
+    "camera": "detail",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        150
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          275,
+          680,
+          520,
+          400
+        ],
+        {
+          "text": "离婚｜财产｜亲友介入",
+          "fontSize": 25
+        }
+      ],
+      [
+        "prop.calendar",
+        "card",
+        [
+          720,
+          390,
+          250,
+          270
+        ],
+        {
+          "title": "预案",
+          "markedCount": 4
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-07",
+      "shot-07-object-1",
+      "shot-07-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-08",
+    "start": 43.233,
+    "end": 45.667,
+    "anchor": "这个时候不要找人去劝",
+    "semanticClaim": "外援不等于改变",
+    "scene": "living",
+    "layout": "phone",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "gesture",
+        "anxious",
+        130
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          60,
+          1120,
+          650,
+          380
+        ],
+        {}
+      ],
+      [
+        "prop.phone",
+        "phone",
+        [
+          720,
+          920,
+          260,
+          470
+        ],
+        {
+          "owner": "woman",
+          "contactName": "情景演绎"
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-08",
+      "shot-08-object-1",
+      "phone",
+      "man",
+      "shot-08-concept"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "up"
+    }
+  },
+  {
+    "id": "shot-09",
+    "start": 45.667,
+    "end": 51.833,
+    "anchor": "也不要卑微挽留",
+    "semanticClaim": "熟悉你的挽留方式",
+    "scene": "living",
+    "layout": "pleading",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "seated-thinking",
+        "sad",
+        180
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        620
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          80,
+          1140,
+          700,
+          390
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          690,
+          690,
+          290,
+          170
+        ],
+        {
+          "text": "别重复旧反应",
+          "fontSize": 24
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-09",
+      "shot-09-object-1",
+      "shot-09-object-2",
+      "man",
+      "woman",
+      "shot-09-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-10",
+    "start": 51.833,
+    "end": 60.733,
+    "anchor": "第2个真相",
+    "semanticClaim": "把猜测当作猜测",
+    "scene": "bedroom",
+    "layout": "phone-mystery",
+    "camera": "phone-close",
+    "roles": {
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        620
+      ]
+    },
+    "props": [
+      [
+        "prop.phone",
+        "phone",
+        [
+          370,
+          660,
+          340,
+          620
+        ],
+        {
+          "owner": "woman",
+          "contactName": "情景演绎",
+          "messages": []
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          150,
+          390,
+          300,
+          140
+        ],
+        {
+          "text": "一种推测",
+          "fontSize": 26
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-10",
+      "phone",
+      "shot-10-object-2",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-11",
+    "start": 60.733,
+    "end": 61.867,
+    "anchor": "你要做好心理准备",
+    "semanticClaim": "为冷淡预留空间",
+    "scene": "living",
+    "layout": "cold",
+    "camera": "close-man",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        380
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        740
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          80,
+          1250,
+          700,
+          360
+        ],
+        {}
+      ],
+      [
+        "text.label",
+        "text",
+        [
+          170,
+          420,
+          740,
+          100
+        ],
+        {
+          "text": "先稳住预期",
+          "fontSize": 42
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-11",
+      "shot-11-object-1",
+      "shot-11-object-2",
+      "man",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-12",
+    "start": 61.867,
+    "end": 65.267,
+    "anchor": "迎接他最冷漠最无情的状态",
+    "semanticClaim": "冷漠不等于结局",
+    "scene": "bedroom",
+    "layout": "distance",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        150
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        630
+      ]
+    },
+    "props": [
+      [
+        "furniture.bed",
+        "furniture",
+        [
+          145,
+          1200,
+          770,
+          400
+        ],
+        {}
+      ],
+      [
+        "prop.calendar",
+        "card",
+        [
+          760,
+          560,
+          210,
+          250
+        ],
+        {
+          "title": "关系阶段",
+          "markedCount": 2
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-12",
+      "shot-12-object-1",
+      "shot-12-object-2",
+      "man",
+      "woman",
+      "shot-12-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-13",
+    "start": 65.267,
+    "end": 70.733,
+    "anchor": "很多原配丈夫看到老婆逼离",
+    "semanticClaim": "收拾行李的那一刻",
+    "scene": "entry",
+    "layout": "departure",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "sad",
+        "anxious",
+        150
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        610
+      ]
+    },
+    "props": [
+      [
+        "furniture.door",
+        "furniture",
+        [
+          800,
+          310,
+          235,
+          980
+        ],
+        {}
+      ],
+      [
+        "prop.suitcase",
+        "furniture",
+        [
+          585,
+          1300,
+          220,
+          250
+        ],
+        {}
+      ],
+      [
+        "prop.backpack",
+        "furniture",
+        [
+          120,
+          1280,
+          190,
+          300
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-13",
+      "shot-13-object-1",
+      "shot-13-object-2",
+      "shot-13-object-3",
+      "man",
+      "woman",
+      "shot-13-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-14",
+    "start": 70.733,
+    "end": 72.033,
+    "anchor": "其实你已经赢了9成",
+    "semanticClaim": "先看清失去与得到",
+    "scene": "study",
+    "layout": "reframe",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        350
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          220,
+          880,
+          360,
+          220
+        ],
+        {
+          "text": "失去控制 ≠ 输掉人生",
+          "fontSize": 24
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          610,
+          680,
+          300,
+          190
+        ],
+        {
+          "text": "把主动权拿回来",
+          "fontSize": 24
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-14",
+      "shot-14-object-1",
+      "shot-14-object-2",
+      "man",
+      "shot-14-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-15",
+    "start": 72.033,
+    "end": 79.933,
+    "anchor": "他嘴上说想要自由",
+    "semanticClaim": "自由也伴随代价",
+    "scene": "memory",
+    "layout": "family-memory",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        140
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        620
+      ]
+    },
+    "props": [
+      [
+        "prop.photo",
+        "card",
+        [
+          360,
+          520,
+          360,
+          380
+        ],
+        {
+          "text": "家庭共同记忆",
+          "fontSize": 23
+        }
+      ],
+      [
+        "prop.backpack",
+        "furniture",
+        [
+          780,
+          1240,
+          170,
+          270
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-15",
+      "shot-15-object-1",
+      "shot-15-object-2",
+      "man",
+      "woman",
+      "shot-15-concept"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "right"
+    }
+  },
+  {
+    "id": "shot-16",
+    "start": 79.933,
+    "end": 89.567,
+    "anchor": "Mark做婚姻咨询这么多年",
+    "semanticClaim": "进入案例拆解",
+    "scene": "consult",
+    "layout": "consult",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "gesture",
+        "neutral",
+        360
+      ]
+    },
+    "props": [
+      [
+        "furniture.bookshelf",
+        "furniture",
+        [
+          90,
+          470,
+          240,
+          620
+        ],
+        {}
+      ],
+      [
+        "furniture.table",
+        "furniture",
+        [
+          390,
+          1240,
+          330,
+          230
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          650,
+          540,
+          280,
+          170
+        ],
+        {
+          "text": "案例复盘",
+          "fontSize": 28
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-16",
+      "shot-16-object-1",
+      "shot-16-object-2",
+      "shot-16-object-3",
+      "man",
+      "shot-16-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-17",
+    "start": 89.567,
+    "end": 95.667,
+    "anchor": "我有个上海的来访者阿东",
+    "semanticClaim": "阿东的故事开始",
+    "scene": "living",
+    "layout": "case",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "neutral",
+        "neutral",
+        140
+      ],
+      "woman": [
+        "arms-crossed",
+        "angry",
+        620
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          70,
+          1190,
+          730,
+          380
+        ],
+        {}
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          805,
+          480,
+          160,
+          210
+        ],
+        {
+          "text": "上海 · 家庭",
+          "fontSize": 19
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-17",
+      "shot-17-object-1",
+      "shot-17-object-2",
+      "man",
+      "woman",
+      "shot-17-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-18",
+    "start": 95.667,
+    "end": 101.333,
+    "anchor": "亲戚朋友轮番上门劝说",
+    "semanticClaim": "劝说没有松动边界",
+    "scene": "entry",
+    "layout": "door-visitors",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "gesture",
+        "anxious",
+        150
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        650
+      ]
+    },
+    "props": [
+      [
+        "furniture.door",
+        "furniture",
+        [
+          800,
+          320,
+          230,
+          950
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          330,
+          800,
+          380,
+          260
+        ],
+        {
+          "text": "亲友轮番劝说",
+          "fontSize": 25
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-18",
+      "shot-18-object-1",
+      "shot-18-object-2",
+      "man",
+      "woman",
+      "shot-18-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-19",
+    "start": 101.333,
+    "end": 106.033,
+    "anchor": "她说她受够了这种生活",
+    "semanticClaim": "厌倦日常相处",
+    "scene": "living",
+    "layout": "routine",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "neutral",
+        "neutral",
+        130
+      ],
+      "woman": [
+        "arms-crossed",
+        "angry",
+        640
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          70,
+          1180,
+          720,
+          380
+        ],
+        {}
+      ],
+      [
+        "furniture.table",
+        "furniture",
+        [
+          320,
+          1380,
+          390,
+          190
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-19",
+      "shot-19-object-1",
+      "shot-19-object-2",
+      "man",
+      "woman",
+      "shot-19-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-20",
+    "start": 106.033,
+    "end": 114.867,
+    "anchor": "孩子刚上一年级",
+    "semanticClaim": "孩子也在关系里",
+    "scene": "living",
+    "layout": "child",
+    "camera": "detail",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        145
+      ]
+    },
+    "props": [
+      [
+        "prop.backpack",
+        "furniture",
+        [
+          420,
+          1030,
+          250,
+          390
+        ],
+        {}
+      ],
+      [
+        "prop.calendar",
+        "card",
+        [
+          690,
+          600,
+          250,
+          280
+        ],
+        {
+          "title": "一年级",
+          "markedCount": 2
+        }
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          130,
+          520,
+          220,
+          230
+        ],
+        {
+          "text": "家庭照片",
+          "fontSize": 20
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-20",
+      "shot-20-object-1",
+      "shot-20-object-2",
+      "shot-20-object-3",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-21",
+    "start": 114.867,
+    "end": 124.067,
+    "anchor": "我求你别再纠缠我了",
+    "semanticClaim": "明确表达想要自由",
+    "scene": "bedroom",
+    "layout": "quote",
+    "camera": "phone-close",
+    "roles": {
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        650
+      ],
+      "man": [
+        "sad",
+        "sad",
+        120
+      ]
+    },
+    "props": [
+      [
+        "prop.phone",
+        "phone",
+        [
+          365,
+          650,
+          340,
+          620
+        ],
+        {
+          "owner": "woman",
+          "contactName": "情景演绎",
+          "messages": []
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-21",
+      "phone",
+      "woman",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-22",
+    "start": 124.067,
+    "end": 129.467,
+    "anchor": "但是从他个人角度我也能够理解",
+    "semanticClaim": "理解诉求，不抹去责任",
+    "scene": "outdoor",
+    "layout": "perspective",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        220
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        610
+      ]
+    },
+    "props": [
+      [
+        "furniture.bench",
+        "furniture",
+        [
+          260,
+          1270,
+          560,
+          220
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          690,
+          500,
+          270,
+          160
+        ],
+        {
+          "text": "听见个人诉求",
+          "fontSize": 23
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-22",
+      "shot-22-object-1",
+      "shot-22-object-2",
+      "man",
+      "woman",
+      "shot-22-concept"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "left"
+    }
+  },
+  {
+    "id": "shot-23",
+    "start": 129.467,
+    "end": 135.067,
+    "anchor": "他不仅是妈妈，还是别人的妻子",
+    "semanticClaim": "身份与责任并存",
+    "scene": "study",
+    "layout": "identity",
+    "camera": "split",
+    "roles": {
+      "woman": [
+        "thinking",
+        "anxious",
+        380
+      ]
+    },
+    "props": [
+      [
+        "prop.calendar",
+        "card",
+        [
+          120,
+          570,
+          290,
+          330
+        ],
+        {
+          "title": "妈妈",
+          "markedCount": 3
+        }
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          620,
+          570,
+          290,
+          330
+        ],
+        {
+          "text": "伴侣",
+          "fontSize": 27
+        }
+      ],
+      [
+        "text.label",
+        "text",
+        [
+          230,
+          1030,
+          650,
+          100
+        ],
+        {
+          "text": "自主选择，也要面对影响",
+          "fontSize": 34
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-23",
+      "shot-23-object-1",
+      "shot-23-object-2",
+      "shot-23-object-3",
+      "woman",
+      "shot-23-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-24",
+    "start": 135.067,
+    "end": 138.967,
+    "anchor": "这位兄弟找到我之前",
+    "semanticClaim": "挽回方法已试遍",
+    "scene": "desk",
+    "layout": "attempts",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        160
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          360,
+          1170,
+          380,
+          250
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          320,
+          850,
+          430,
+          250
+        ],
+        {
+          "text": "方法清单",
+          "fontSize": 28
+        }
+      ],
+      [
+        "prop.calendar",
+        "card",
+        [
+          770,
+          470,
+          200,
+          240
+        ],
+        {
+          "title": "反复尝试",
+          "markedCount": 5
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-24",
+      "shot-24-object-1",
+      "shot-24-object-2",
+      "shot-24-object-3",
+      "man",
+      "shot-24-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-25",
+    "start": 138.967,
+    "end": 142.167,
+    "anchor": "拉孩子博取同情",
+    "semanticClaim": "把孩子卷入拉扯",
+    "scene": "living",
+    "layout": "child-pressure",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "gesture",
+        "anxious",
+        150
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        650
+      ]
+    },
+    "props": [
+      [
+        "prop.backpack",
+        "furniture",
+        [
+          420,
+          1030,
+          200,
+          310
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          180,
+          660,
+          310,
+          170
+        ],
+        {
+          "text": "孩子不该当筹码",
+          "fontSize": 22
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-25",
+      "shot-25-object-1",
+      "shot-25-object-2",
+      "man",
+      "woman",
+      "shot-25-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-26",
+    "start": 142.167,
+    "end": 151.633,
+    "anchor": "甚至下跪求他回家",
+    "semanticClaim": "低姿态没有带来回应",
+    "scene": "living",
+    "layout": "pleading-result",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "seated-thinking",
+        "sad",
+        170
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        640
+      ]
+    },
+    "props": [
+      [
+        "furniture.sofa",
+        "furniture",
+        [
+          60,
+          1210,
+          730,
+          360
+        ],
+        {}
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          790,
+          620,
+          180,
+          230
+        ],
+        {
+          "text": "沉默回应",
+          "fontSize": 20
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-26",
+      "shot-26-object-1",
+      "shot-26-object-2",
+      "man",
+      "woman",
+      "shot-26-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-27",
+    "start": 151.633,
+    "end": 160.433,
+    "anchor": "这个时候再去示弱",
+    "semanticClaim": "先停下无效动作",
+    "scene": "study",
+    "layout": "pause",
+    "camera": "close-man",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        340
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          350,
+          770,
+          400,
+          230
+        ],
+        {
+          "text": "停止重复求和",
+          "fontSize": 28
+        }
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          670,
+          1130,
+          300,
+          180
+        ],
+        {
+          "text": "五个深坑",
+          "fontSize": 26
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-27",
+      "shot-27-object-1",
+      "shot-27-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-28",
+    "start": 160.433,
+    "end": 171.733,
+    "anchor": "首先第1个就是你千万不要相信他说的失望型离婚",
+    "semanticClaim": "陷阱一｜只听单方解释",
+    "scene": "study",
+    "layout": "trap-one",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        150
+      ],
+      "woman": [
+        "gesture",
+        "neutral",
+        620
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          330,
+          870,
+          450,
+          270
+        ],
+        {
+          "text": "失望型离婚？",
+          "fontSize": 32
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          720,
+          520,
+          250,
+          150
+        ],
+        {
+          "text": "先核对事实",
+          "fontSize": 22
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-28",
+      "shot-28-object-1",
+      "shot-28-object-2",
+      "man",
+      "woman",
+      "shot-28-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-29",
+    "start": 171.733,
+    "end": 184.867,
+    "anchor": "因为婚姻是双向的",
+    "semanticClaim": "关系需要双向检视",
+    "scene": "living",
+    "layout": "two-sides",
+    "camera": "split",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        150
+      ],
+      "woman": [
+        "think",
+        "neutral",
+        630
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          360,
+          1260,
+          360,
+          230
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          150,
+          700,
+          300,
+          180
+        ],
+        {
+          "text": "他的感受",
+          "fontSize": 23
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          630,
+          700,
+          300,
+          180
+        ],
+        {
+          "text": "你的感受",
+          "fontSize": 23
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-29",
+      "shot-29-object-1",
+      "shot-29-object-2",
+      "shot-29-object-3",
+      "man",
+      "woman",
+      "shot-29-concept"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "up"
+    }
+  },
+  {
+    "id": "shot-30",
+    "start": 184.867,
+    "end": 188.333,
+    "anchor": "之前干什么去了",
+    "semanticClaim": "回看关系的时间线",
+    "scene": "desk",
+    "layout": "timeline",
+    "camera": "detail",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        140
+      ]
+    },
+    "props": [
+      [
+        "prop.calendar",
+        "card",
+        [
+          180,
+          600,
+          720,
+          410
+        ],
+        {
+          "title": "7年 → 10年 → 今天",
+          "markedCount": 5
+        }
+      ],
+      [
+        "prop.photo",
+        "card",
+        [
+          400,
+          1080,
+          270,
+          240
+        ],
+        {
+          "text": "共同经历",
+          "fontSize": 22
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-30",
+      "shot-30-object-1",
+      "shot-30-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-31",
+    "start": 188.333,
+    "end": 208.367,
+    "anchor": "如果这些都没有",
+    "semanticClaim": "事实与推断分开",
+    "scene": "study",
+    "layout": "inference",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        350
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          260,
+          820,
+          560,
+          250
+        ],
+        {
+          "text": "他说法 ≠ 已证实原因",
+          "fontSize": 25
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          690,
+          540,
+          250,
+          160
+        ],
+        {
+          "text": "保留判断",
+          "fontSize": 24
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-31",
+      "shot-31-object-1",
+      "shot-31-object-2",
+      "man",
+      "shot-31-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-32",
+    "start": 208.367,
+    "end": 213.367,
+    "anchor": "第二个就是不要拿你手里的证据去找他对质",
+    "semanticClaim": "陷阱二｜别急着对质",
+    "scene": "study",
+    "layout": "evidence",
+    "camera": "phone-close",
+    "roles": {
+      "man": [
+        "think",
+        "anxious",
+        120
+      ]
+    },
+    "props": [
+      [
+        "prop.phone",
+        "phone",
+        [
+          370,
+          650,
+          340,
+          620
+        ],
+        {
+          "owner": "man",
+          "contactName": "待核对的线索",
+          "messages": []
+        }
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          700,
+          1160,
+          280,
+          190
+        ],
+        {
+          "text": "证据先收好",
+          "fontSize": 23
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-32",
+      "phone-evidence",
+      "shot-32-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-33",
+    "start": 213.367,
+    "end": 225.333,
+    "anchor": "聊天记录、行车记录仪",
+    "semanticClaim": "证据留存，不是情绪武器",
+    "scene": "desk",
+    "layout": "evidence-items",
+    "camera": "detail",
+    "roles": {},
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          230,
+          530,
+          620,
+          430
+        ],
+        {
+          "text": "聊天记录 · 行车记录",
+          "fontSize": 29
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          560,
+          1050,
+          380,
+          180
+        ],
+        {
+          "text": "先保存，再决定",
+          "fontSize": 26
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-33",
+      "shot-33-object-1",
+      "shot-33-object-2"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-34",
+    "start": 225.333,
+    "end": 235.267,
+    "anchor": "既然你都知道了，那我们就离婚吧",
+    "semanticClaim": "对质未必换来解释",
+    "scene": "phone",
+    "layout": "confrontation",
+    "camera": "phone-close",
+    "roles": {
+      "man": [
+        "surprised",
+        "anxious",
+        140
+      ]
+    },
+    "props": [
+      [
+        "prop.phone",
+        "phone",
+        [
+          370,
+          650,
+          340,
+          620
+        ],
+        {
+          "owner": "woman",
+          "contactName": "情景演绎",
+          "messages": []
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          130,
+          430,
+          280,
+          140
+        ],
+        {
+          "text": "结果可能不同",
+          "fontSize": 22
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-34",
+      "phone-evidence",
+      "shot-34-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-35",
+    "start": 235.267,
+    "end": 257.0,
+    "anchor": "第3个点，不管你发现他有多过分",
+    "semanticClaim": "陷阱三｜情绪上头前暂停",
+    "scene": "living",
+    "layout": "deescalate",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "surprised",
+        "angry",
+        130
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        640
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          330,
+          700,
+          430,
+          200
+        ],
+        {
+          "text": "停一下 · 离开现场",
+          "fontSize": 27
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-35",
+      "shot-35-object-1",
+      "man",
+      "woman",
+      "shot-35-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-36",
+    "start": 257.0,
+    "end": 265.367,
+    "anchor": "你一旦动手",
+    "semanticClaim": "暴力会改变局面",
+    "scene": "study",
+    "layout": "consequence",
+    "camera": "close-man",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        360
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          310,
+          820,
+          480,
+          260
+        ],
+        {
+          "text": "冲动 → 丧失主动",
+          "fontSize": 27
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          570,
+          1170,
+          350,
+          150
+        ],
+        {
+          "text": "不动手",
+          "fontSize": 32
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-36",
+      "shot-36-object-1",
+      "shot-36-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "right"
+    }
+  },
+  {
+    "id": "shot-37",
+    "start": 265.367,
+    "end": 270.3,
+    "anchor": "第4个，从现在开始",
+    "semanticClaim": "陷阱四｜承诺需要验证",
+    "scene": "living",
+    "layout": "promise",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        150
+      ],
+      "woman": [
+        "gesture",
+        "neutral",
+        640
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          350,
+          1240,
+          380,
+          240
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          380,
+          940,
+          320,
+          190
+        ],
+        {
+          "text": "言语 ≠ 行动",
+          "fontSize": 29
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-37",
+      "shot-37-object-1",
+      "shot-37-object-2",
+      "man",
+      "woman",
+      "shot-37-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-38",
+    "start": 270.3,
+    "end": 279.333,
+    "anchor": "什么我离婚不是因为别人",
+    "semanticClaim": "把口头解释写下来",
+    "scene": "phone",
+    "layout": "phone-promises",
+    "camera": "phone-close",
+    "roles": {
+      "woman": [
+        "gesture",
+        "neutral",
+        140
+      ]
+    },
+    "props": [
+      [
+        "prop.phone",
+        "phone",
+        [
+          365,
+          650,
+          340,
+          620
+        ],
+        {
+          "owner": "woman",
+          "contactName": "情景演绎",
+          "messages": []
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-38",
+      "phone-evidence",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-39",
+    "start": 279.333,
+    "end": 285.067,
+    "anchor": "离婚之后孩子我照样照顾",
+    "semanticClaim": "照顾安排要落到细节",
+    "scene": "kitchen",
+    "layout": "child-plan",
+    "camera": "detail",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        150
+      ]
+    },
+    "props": [
+      [
+        "prop.calendar",
+        "card",
+        [
+          250,
+          570,
+          580,
+          470
+        ],
+        {
+          "title": "探视 · 时间 · 责任",
+          "markedCount": 3
+        }
+      ],
+      [
+        "prop.backpack",
+        "furniture",
+        [
+          650,
+          1130,
+          200,
+          310
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-39",
+      "shot-39-object-1",
+      "shot-39-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-40",
+    "start": 285.067,
+    "end": 288.233,
+    "anchor": "这些话全都不要信",
+    "semanticClaim": "看长期行动，不只听承诺",
+    "scene": "living",
+    "layout": "verify",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        340
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          300,
+          820,
+          500,
+          250
+        ],
+        {
+          "text": "持续行动才可验证",
+          "fontSize": 26
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          680,
+          550,
+          260,
+          150
+        ],
+        {
+          "text": "保留边界",
+          "fontSize": 24
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-40",
+      "shot-40-object-1",
+      "shot-40-object-2",
+      "man",
+      "shot-40-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-41",
+    "start": 288.233,
+    "end": 305.633,
+    "anchor": "第5个不要靠妥协退让，换他回头",
+    "semanticClaim": "陷阱五｜妥协换不来选择",
+    "scene": "living",
+    "layout": "concession",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "gesture",
+        "anxious",
+        140
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        650
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          350,
+          1220,
+          360,
+          240
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          335,
+          910,
+          390,
+          210
+        ],
+        {
+          "text": "讨好 ≠ 复合",
+          "fontSize": 30
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-41",
+      "shot-41-object-1",
+      "shot-41-object-2",
+      "man",
+      "woman",
+      "shot-41-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-42",
+    "start": 305.633,
+    "end": 313.1,
+    "anchor": "他太清楚你的软肋",
+    "semanticClaim": "看清自己在害怕什么",
+    "scene": "bedroom",
+    "layout": "fear",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "sad",
+        "anxious",
+        150
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          250,
+          630,
+          580,
+          280
+        ],
+        {
+          "text": "孩子 · 面子 · 再婚",
+          "fontSize": 28
+        }
+      ],
+      [
+        "furniture.bed",
+        "furniture",
+        [
+          150,
+          1270,
+          740,
+          350
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-42",
+      "shot-42-object-1",
+      "shot-42-object-2",
+      "man",
+      "shot-42-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-43",
+    "start": 313.1,
+    "end": 317.333,
+    "anchor": "有的男人还会给他买房、转账、送礼物",
+    "semanticClaim": "付出不能购买关系",
+    "scene": "desk",
+    "layout": "gifts",
+    "camera": "detail",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        150
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          230,
+          660,
+          600,
+          260
+        ],
+        {
+          "text": "房子 · 转账 · 礼物",
+          "fontSize": 28
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          520,
+          1040,
+          370,
+          180
+        ],
+        {
+          "text": "不是修复方案",
+          "fontSize": 25
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-43",
+      "shot-43-object-1",
+      "shot-43-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "left"
+    }
+  },
+  {
+    "id": "shot-44",
+    "start": 317.333,
+    "end": 326.633,
+    "anchor": "你越是这样，他越觉得离开你是正确的选择",
+    "semanticClaim": "讨好可能加深失衡",
+    "scene": "living",
+    "layout": "imbalance",
+    "camera": "split",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        150
+      ],
+      "woman": [
+        "arms-crossed",
+        "neutral",
+        630
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          160,
+          650,
+          320,
+          170
+        ],
+        {
+          "text": "越退让",
+          "fontSize": 25
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          600,
+          650,
+          320,
+          170
+        ],
+        {
+          "text": "越失衡",
+          "fontSize": 25
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-44",
+      "shot-44-object-1",
+      "shot-44-object-2",
+      "man",
+      "woman",
+      "shot-44-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-45",
+    "start": 326.633,
+    "end": 333.7,
+    "anchor": "你越崩溃",
+    "semanticClaim": "把情绪从对方目光中拿回",
+    "scene": "bedroom",
+    "layout": "collapse",
+    "camera": "close-man",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        360
+      ]
+    },
+    "props": [
+      [
+        "prop.photo",
+        "card",
+        [
+          660,
+          620,
+          210,
+          270
+        ],
+        {
+          "text": "旁人目光",
+          "fontSize": 20
+        }
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          260,
+          1050,
+          430,
+          190
+        ],
+        {
+          "text": "先照顾自己的状态",
+          "fontSize": 25
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-45",
+      "shot-45-object-1",
+      "shot-45-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-46",
+    "start": 333.7,
+    "end": 341.367,
+    "anchor": "我给大家准备了一份破冰攻略",
+    "semanticClaim": "本段转为方法引导",
+    "scene": "consult",
+    "layout": "cta",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "gesture",
+        "neutral",
+        340
+      ]
+    },
+    "props": [
+      [
+        "furniture.table",
+        "furniture",
+        [
+          360,
+          1240,
+          350,
+          220
+        ],
+        {}
+      ],
+      [
+        "prop.folder",
+        "card",
+        [
+          340,
+          850,
+          410,
+          270
+        ],
+        {
+          "text": "破冰攻略",
+          "fontSize": 31
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-46",
+      "shot-46-object-1",
+      "shot-46-object-2",
+      "man",
+      "shot-46-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-47",
+    "start": 341.367,
+    "end": 349.067,
+    "anchor": "有需要的兄弟扣776",
+    "semanticClaim": "进一步了解方法",
+    "scene": "desk",
+    "layout": "cta-code",
+    "camera": "close-man",
+    "roles": {
+      "man": [
+        "gesture",
+        "neutral",
+        360
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          320,
+          660,
+          440,
+          250
+        ],
+        {
+          "text": "776",
+          "fontSize": 64
+        }
+      ],
+      [
+        "text.label",
+        "text",
+        [
+          260,
+          1020,
+          560,
+          100
+        ],
+        {
+          "text": "留言获取后续说明",
+          "fontSize": 30
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-47",
+      "shot-47-object-1",
+      "shot-47-object-2",
+      "man"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-48",
+    "start": 349.067,
+    "end": 352.967,
+    "anchor": "委屈换不来真心",
+    "semanticClaim": "委屈不是修复策略",
+    "scene": "outdoor",
+    "layout": "closing",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "sad",
+        "sad",
+        180
+      ],
+      "woman": [
+        "turning",
+        "neutral",
+        650
+      ]
+    },
+    "props": [
+      [
+        "furniture.bench",
+        "furniture",
+        [
+          260,
+          1260,
+          570,
+          230
+        ],
+        {}
+      ],
+      [
+        "prop.note",
+        "card",
+        [
+          385,
+          650,
+          310,
+          170
+        ],
+        {
+          "text": "委屈 ≠ 真心",
+          "fontSize": 27
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-48",
+      "shot-48-object-1",
+      "shot-48-object-2",
+      "man",
+      "woman",
+      "shot-48-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-49",
+    "start": 352.967,
+    "end": 358.467,
+    "anchor": "真正厉害的原皮不靠哭，不靠闹",
+    "semanticClaim": "冷静与策略",
+    "scene": "study",
+    "layout": "strategy",
+    "camera": "medium",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        360
+      ]
+    },
+    "props": [
+      [
+        "prop.folder",
+        "card",
+        [
+          310,
+          830,
+          480,
+          240
+        ],
+        {
+          "text": "冷静 · 策略 · 边界",
+          "fontSize": 27
+        }
+      ],
+      [
+        "furniture.bookshelf",
+        "furniture",
+        [
+          760,
+          490,
+          220,
+          580
+        ],
+        {}
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-49",
+      "shot-49-object-1",
+      "shot-49-object-2",
+      "man",
+      "shot-49-concept"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  },
+  {
+    "id": "shot-50",
+    "start": 358.467,
+    "end": 362.467,
+    "anchor": "婚姻能不能继续",
+    "semanticClaim": "把决定权交还当事人",
+    "scene": "outdoor",
+    "layout": "decision",
+    "camera": "wide",
+    "roles": {
+      "man": [
+        "think",
+        "neutral",
+        180
+      ],
+      "woman": [
+        "thinking",
+        "neutral",
+        650
+      ]
+    },
+    "props": [
+      [
+        "furniture.bench",
+        "furniture",
+        [
+          260,
+          1270,
+          570,
+          230
+        ],
+        {}
+      ],
+      [
+        "prop.calendar",
+        "card",
+        [
+          760,
+          560,
+          220,
+          280
+        ],
+        {
+          "title": "下一步由你决定",
+          "markedCount": 1
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-50",
+      "shot-50-object-1",
+      "shot-50-object-2",
+      "man",
+      "woman",
+      "shot-50-concept"
+    ],
+    "transitionIn": {
+      "kind": "push",
+      "durationFrames": 18,
+      "direction": "up"
+    }
+  },
+  {
+    "id": "shot-51",
+    "start": 362.467,
+    "end": 364.133,
+    "anchor": "而是看你怎么决定",
+    "semanticClaim": "决定权回到自己手中",
+    "scene": "outdoor",
+    "layout": "final",
+    "camera": "close-woman",
+    "roles": {
+      "woman": [
+        "thinking",
+        "neutral",
+        370
+      ]
+    },
+    "props": [
+      [
+        "prop.note",
+        "card",
+        [
+          350,
+          780,
+          400,
+          180
+        ],
+        {
+          "text": "你的选择",
+          "fontSize": 32
+        }
+      ]
+    ],
+    "objectIds": [
+      "paper",
+      "bg-51",
+      "shot-51-object-1",
+      "woman"
+    ],
+    "transitionIn": {
+      "kind": "cut"
+    }
+  }
+]

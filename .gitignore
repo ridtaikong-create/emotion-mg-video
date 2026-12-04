@@ -1,0 +1,9 @@
+/node_modules
+node_modules
+work/
+public/audio.mp3
+output/*.tmp.mp4
+output/v8-segments/
+output/emotion-v8-visual-only.mp4
+output/v8-range-check.*
+reports/v8/production-review/frame-*.png

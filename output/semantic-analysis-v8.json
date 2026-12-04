@@ -1,0 +1,25 @@
+{
+  "topic": "A wife has moved out and says she wants a divorce; the narration presents three claims, an illustrative case, five cautions, and a closing decision frame.",
+  "narrativeArc": [
+    "departure and resolve",
+    "three narrated claims",
+    "case illustration",
+    "five cautionary traps",
+    "calm and personal decision"
+  ],
+  "roles": {
+    "man": "husband in the illustrated case",
+    "woman": "wife in the illustrated case"
+  },
+  "contentCautions": [
+    "The claim about a third party is presented in the script as the narrator's inference; visuals label it as a hypothesis, not verified fact.",
+    "Chat bubbles are explicitly marked as dramatization and quote only lines present in the script.",
+    "The child is represented through school objects and family artifacts; no child is used as a persuasion prop."
+  ],
+  "beatCount": 51,
+  "inputHashes": {
+    "audio.mp3": "9fcc9c7a91de800f551282477a0cadf4d35bf8a6bb879179ccfa85e43fa76a86",
+    "script.txt": "8b598ec3204b4fc68ed9b502a8b006c77a4c8184d2d50129c72d37427dd6a4db"
+  },
+  "timing": "fresh local Whisper word timing aligned to the complete canonical script; captions used only for sync"
+}
