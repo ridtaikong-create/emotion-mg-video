@@ -1,0 +1,1 @@
+export type V3Shot={id:string;start:number;end:number;semantic:string;intent:string;scene:string;characters:string[];actions:string[];emotion:string;composition:string;effects:string[];transition:string;fallback:boolean};

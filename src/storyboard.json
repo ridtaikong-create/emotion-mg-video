@@ -1,0 +1,82 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.06,
+    "scene": "chat",
+    "title": "假装恋爱脑",
+    "accent": "让情绪先开口",
+    "note": "亲密 / 情感表达",
+    "warm": false,
+    "script": "假装恋爱脑才是让男人最上头最狠的必杀技"
+  },
+  {
+    "start": 4.06,
+    "end": 7.48,
+    "scene": "walk",
+    "title": "一起走过日常",
+    "accent": "让距离慢慢靠近",
+    "note": "同行 / 城市夜色",
+    "warm": true,
+    "script": "这一招对所有男人都适用只要他还活着还在地球上喘气"
+  },
+  {
+    "start": 7.48,
+    "end": 10.0,
+    "scene": "chase",
+    "title": "靠近与退避",
+    "accent": "关系里的追逃",
+    "note": "距离 / 情绪变化",
+    "warm": false,
+    "script": "就没有哪个男人能逃得过我隐约预感到今天只要你敢留下一句回来"
+  },
+  {
+    "start": 10.0,
+    "end": 11.78,
+    "scene": "phone",
+    "title": "一句「回来」",
+    "accent": "让联系发生",
+    "note": "消息 / 心意传达",
+    "warm": false,
+    "script": "就没有哪个男人能逃得过我隐约预感到今天只要你敢留下一句回来"
+  },
+  {
+    "start": 11.78,
+    "end": 15.58,
+    "scene": "date",
+    "title": "心意在靠近",
+    "accent": "在日常中传递",
+    "note": "亲密 / 情绪传达",
+    "warm": false,
+    "script": "那这份心意会悄悄传到男生心里因为没有男人能拒绝"
+  },
+  {
+    "start": 15.58,
+    "end": 19.24,
+    "scene": "think",
+    "title": "被肯定的感觉",
+    "accent": "悄悄改变心情",
+    "note": "思考 / 自我认同",
+    "warm": false,
+    "script": "一个女人对自己恋爱脑这对她来说是对自己魅力的最高认证"
+  },
+  {
+    "start": 19.24,
+    "end": 24.6,
+    "scene": "chat",
+    "title": "3句恋爱话术",
+    "accent": "表达与情绪",
+    "note": "对话 / 关系互动",
+    "warm": false,
+    "script": "也是他以后出去吹牛的最好素材接下来明川给你3句终极恋爱话术"
+  },
+  {
+    "start": 24.6,
+    "end": 30,
+    "scene": "chat",
+    "title": "3句恋爱话术",
+    "accent": "表达与情绪",
+    "note": "对话 / 关系互动",
+    "warm": false,
+    "script": "不用你特意去练习也不用说的多动听但你一定要记住这些话只说给男人听"
+  }
+]
