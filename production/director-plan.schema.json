@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V7 per-video director plan",
+  "type": "object",
+  "required": ["inputHashes", "analysis", "beats"],
+  "properties": {
+    "sourceBranch": {"type": "string"},
+    "sourceCommit": {"type": "string"},
+    "inputHashes": {
+      "type": "object",
+      "required": ["audio.mp3", "script.txt"],
+      "properties": {
+        "audio.mp3": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "script.txt": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "analysis": {"type": "object", "minProperties": 1},
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["anchor", "claim", "concept", "scene", "action", "effect", "composition", "transition", "characters", "carry", "stages", "eventTypes", "note"],
+        "properties": {
+          "anchor": {"type": "string", "minLength": 2},
+          "claim": {"type": "string", "minLength": 1},
+          "concept": {"type": "string", "minLength": 1},
+          "scene": {"type": "string"},
+          "action": {"type": "string"},
+          "effect": {"type": "string"},
+          "composition": {"type": "string"},
+          "transition": {"type": "string"},
+          "characters": {"type": "array", "items": {"enum": ["woman", "man"]}},
+          "carry": {"type": "object", "required": ["characters", "prop", "emotionalState"]},
+          "stages": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+          "eventTypes": {"type": "array", "minItems": 2, "items": {"type": "string"}},
+          "dialogue": {"type": "array", "items": {"type": "string"}},
+          "draftText": {"type": "string"},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  }
+}

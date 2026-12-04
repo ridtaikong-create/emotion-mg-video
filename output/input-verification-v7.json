@@ -1,0 +1,70 @@
+{
+  "audio": {
+    "sha256": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+    "bytes": 2486642,
+    "durationSeconds": 155.376327
+  },
+  "script": {
+    "sha256": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2",
+    "bytes": 3134,
+    "characters": 1046,
+    "opening": "假装恋爱脑才是让男人最上头最狠的必杀技，这一招对所有男人都适用，只要他还",
+    "ending": "成本制造最大的情绪波动，你给他的是恋爱感，不是把主动权交给他，明白了吗？"
+  },
+  "sourceCommit": "b21191234e10f74404b14f5daadea3aad30c38af",
+  "sourceBranch": "workspace work snapshot (local file upload branch; not remote main)",
+  "asr": "fresh local Whisper; current audio/script hash matched",
+  "subtitleAlignment": {
+    "duration": 155.376327,
+    "frames": 4662,
+    "fps": 30,
+    "inputHashes": {
+      "audio.mp3": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+      "script.txt": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2"
+    },
+    "cacheKey": "30f95b1c3301f079",
+    "characters": 939,
+    "timingSources": {
+      "exact": 889,
+      "replacement": 47,
+      "omission": 3
+    },
+    "lastCaption": {
+      "text": "明白了吗",
+      "start": 154.2,
+      "end": 154.7,
+      "chars": [
+        {
+          "text": "明",
+          "start": 154.2,
+          "end": 154.33
+        },
+        {
+          "text": "白",
+          "start": 154.33,
+          "end": 154.46
+        },
+        {
+          "text": "了",
+          "start": 154.46,
+          "end": 154.6
+        },
+        {
+          "text": "吗",
+          "start": 154.6,
+          "end": 154.7
+        }
+      ]
+    },
+    "method": "fresh local Whisper word timing + canonical replacement intervals; omissions interpolated",
+    "manualListeningVerified": false
+  },
+  "comparedWithV6": {
+    "v6AudioSha256": "8ceb02f208c714ccac6236b9e456da8a098499daab091c33b9f4c8ec7c410554",
+    "v6ScriptSha256": "fce6af12de5eb1b07081996b06efdf26f453745330246255b2ec323cc1908f75",
+    "audioChanged": true,
+    "scriptChanged": true
+  },
+  "verified": true,
+  "sourceCommitStatus": "input snapshot exists in the task workspace; original audio and script are intentionally omitted from the V7 PR"
+}

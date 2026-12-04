@@ -1,3 +1,18 @@
+# V7 稳定视频生产系统
+
+当前稳定版本标签：`v7.0.0`。日常生产入口为 `npm run produce:v7`：对当前输入做哈希验证、按需本地 Whisper 对齐、编译本条 job 的导演分镜、检查、完整分段渲染、合并和验收。
+
+开始前先根据完整文案，按 [`production/GPT6-LUNA.md`](production/GPT6-LUNA.md) 为该输入哈希创建 `production/jobs/<jobKey>/director-plan.json`；通用角色、场景与动画组件位于 `src/`，资产与语义枚举见 `production/asset-registry.json`。详细操作和回退方式见 [`PRODUCTION.md`](PRODUCTION.md)。
+
+```bash
+npm run inspect-input:v7
+npm run produce:v7
+```
+
+日常生产只替换根目录 `audio.mp3` 和 `script.txt`，不提交原始输入。生产产物写入 `output/`；逐 job 的导演数据与分镜保存在 `production/jobs/<jobKey>/`。V1–V6 说明保留作历史记录，不用于日常生产。
+
+---
+
 # V4：场景内随配音持续更新
 
 当前生产入口：`npm run prepare:v4`（当前音频全新本地识别和对齐）→ `npm run render:v4`（自动语义阶段编排、分段渲染和合成）→ `npm run verify:v4`（比例、原声波形、低变化扫描和抽帧）。`npm run studio:v4` 打开本轮时间轴。

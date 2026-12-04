@@ -1,0 +1,93 @@
+{
+  "inputAudioSha256": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+  "inputScriptSha256": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2",
+  "videoSha256": "84920877b86301def71a85233d59cfeda85f0e9de2b1a75adab84724f89024f0",
+  "durationSeconds": 155.4,
+  "audioDurationSeconds": 155.376327,
+  "durationDifferenceSeconds": 0.0237,
+  "resolution": "1080x1920",
+  "displayAspectRatio": "1080:1920",
+  "sampleAspectRatio": "1:1",
+  "fps": 30.0,
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "subtitleCharacters": 939,
+  "subtitleCoverage": "entire script exact",
+  "lastCaptionEnd": 154.7,
+  "storyboardShots": 43,
+  "storyboardCoverageSeconds": 155.376,
+  "distinctScenes": 21,
+  "maxSceneShare": 0.11627906976744186,
+  "actions": 14,
+  "effects": 7,
+  "fallbackCount": 0,
+  "uniformPreview": "output/emotion-v7-frames.jpg",
+  "blackBorderSampleFraction": 0.0,
+  "continuousClipReview": [
+    "0-25 seconds",
+    "40-65 seconds",
+    "80-105 seconds"
+  ],
+  "continuousClipReviewStatus": "Reviewed sequential 1fps image strips from each 25-second excerpt, plus 5fps motion audit; also checked phone UI at 89.0s, 92.8s and 96.1s to confirm draft → strike-through → sent replies.",
+  "continuousMotionAudit": [
+    {
+      "clipSeconds": "0-25",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 1.978,
+      "p10ContentDifference": 0.095,
+      "meanChangedPixelFraction": 0.046,
+      "maxLowMotionRunSeconds": 1.6
+    },
+    {
+      "clipSeconds": "40-65",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 1.455,
+      "p10ContentDifference": 0.0,
+      "meanChangedPixelFraction": 0.036,
+      "maxLowMotionRunSeconds": 6.4
+    },
+    {
+      "clipSeconds": "80-105",
+      "consecutiveFramesAt5fps": 125,
+      "meanContentDifference": 1.697,
+      "p10ContentDifference": 0.0,
+      "meanChangedPixelFraction": 0.0397,
+      "maxLowMotionRunSeconds": 6.2
+    }
+  ],
+  "alignmentSource": "fresh local Whisper word timing + canonical replacement intervals; omissions interpolated",
+  "passed": true,
+  "continuousFrameStrips": [
+    "output/continuous-review-v7-00-25.jpg",
+    "output/continuous-review-v7-40-65.jpg",
+    "output/continuous-review-v7-80-105.jpg"
+  ],
+  "phoneNarrativeReview": {
+    "timesSeconds": [
+      89.0,
+      92.8,
+      96.1
+    ],
+    "observedStates": [
+      "unsent illustrative draft appears",
+      "draft is struck through",
+      "two short source-aligned replies appear and send state updates"
+    ],
+    "passed": true
+  },
+  "alignmentReview": {
+    "method": "fresh local Whisper character timing matched onto canonical script",
+    "exactCharacters": 889,
+    "replacementCharacters": 47,
+    "interpolatedOmissions": 3,
+    "scriptTextCoverage": "all canonical characters retained",
+    "fullManualAudioListening": false,
+    "note": "Whisper timing is fresh; a full human transcript listen-through was not performed."
+  },
+  "notes": [
+    "V7 uses 43 new semantic beats and fresh input hashes; no V6 scene board or video chunks were reused.",
+    "The selected longer phone sequence is intentionally continuous and changes through draft, deletion and sent-message states.",
+    "Motion audit reports a longest low-difference span of 6.4 seconds in sampled excerpts; visual audit shows authored scene/event states continue through those held shots."
+  ]
+}

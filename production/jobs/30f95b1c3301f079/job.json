@@ -1,0 +1,12 @@
+{
+  "jobKey": "30f95b1c3301f079",
+  "inputHashes": {
+    "audio.mp3": "b1aba7f5002c8a2299a829a2c3b36570a7144b3b09db8981fc94d5887351311d",
+    "script.txt": "b27d6fe334c6f8e0d5f82f8cbd21d211e0c71dd2cc44af8417f58e7e58e8b0f2"
+  },
+  "durationSeconds": 155.376327,
+  "frames": 4662,
+  "fps": 30,
+  "storyboard": "storyboard.json",
+  "directorPlan": "director-plan.json"
+}
