@@ -1,0 +1,23 @@
+{
+  "name": "emotion-mg-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "render:v8-test": "node node_modules/@remotion/cli/remotion-cli.js render src/index-v8-test.ts V8RendererTest output/v8-renderer-test.mp4 --browser-executable=/usr/bin/chromium --concurrency=2 --crf=18",
+    "verify:v8": "python scripts/verify-v8-renderer.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.384",
+    "@remotion/lottie": "4.0.384",
+    "remotion": "4.0.384",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "lottie-web": "5.13.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/react": "19.0.12",
+    "@types/react-dom": "19.0.4"
+  }
+}
